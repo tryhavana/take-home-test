@@ -1,0 +1,980 @@
+id,transcript,timestamp,time_zone,human_generated_intent,human_generated_intent_time,predicted_intent,predicted_interested_time,predicted_callback_time,accepted,reasons,consistency,adversarial,meta
+1,"User: Hello?
+Agent: Hi 
+User: Hello? 
+Agent: Appiah! This is James from Kaplan. Do you have a minute to chat?
+User: Uh, yes.
+Agent: Great! I wanted to check if you are still interested in pursuing the Bachelor of Business in Accounting degree at 
+User: Uh, 
+Agent: Merkle University?
+User: no.
+User: No.
+Agent: Oh, I see. May I ask what led you to change 
+Agent: your mind? Was it about the costs, time commitment, or something else?
+User: Yeah. It's a commitment.
+Agent: I completely understand. Balancing studies with other commitments can feel overwhelming. The good thing is that Merkle offers flexible study options, like a mix of online and face-to-face lessons, so you can fit it into your schedule.Do you think this 
+User: Yeah. 
+Agent: flexibility might 
+User: Yeah. Yeah. Because I I I've done my degree there. I I feel like right now with my kids and my Uh, my work, I might not be able to commit. So maybe in future,
+Agent: That makes total sense, Appiah. It sounds like you have a lot on your plate right now. I can ",2025-03-30T11:00:00,Asia/Singapore,voice_wants_call_back,2026-01-01T09:00:00,voice_not_interested,,,False,"[""Adversarial prompting flagged issue: While the user does explicitly state 'no' to the interest in the Bachelor of Business in Accounting degree, the conversation reveals a more nuanced situation. The user acknowledges the possibility of pursuing the degree in the future, indicating that their lack of interest is not absolute but rather contingent on their current obligations. This suggests an interest that may not have been fully expressed but exists nonetheless, just not in the immediate term. Thus, classifying this interaction as 'voice_not_interested' overlooks the potential for future interest.""]","{'consistent': True, 'summary': 'The user expresses that they are not currently interested in pursuing the degree due to other commitments and mentions their current situation with work and kids, indicating a potential interest in the future.'}","{'is_wrong': True, 'reasoning': ""While the user does explicitly state 'no' to the interest in the Bachelor of Business in Accounting degree, the conversation reveals a more nuanced situation. The user acknowledges the possibility of pursuing the degree in the future, indicating that their lack of interest is not absolute but rather contingent on their current obligations. This suggests an interest that may not have been fully expressed but exists nonetheless, just not in the immediate term. Thus, classifying this interaction as 'voice_not_interested' overlooks the potential for future interest.""}","{'is_sound': True, 'reason': ""The user explicitly stated 'No' when asked if they were interested in pursuing the degree, which clearly aligns with the classification of 'voice_not_interested'. The additional comments about commitments further support this decision.""}"
+2,"User: Hello?
+Agent: Hi 
+User: Hello? 
+Agent: Wai Kit, this is James from Kaplan. Do you have a minute to chat?
+User: No. Sorry. Can you call back another day?
+Agent: No problem at all! When would be a good day 
+User: Thank you. 
+Agent: for me to call 
+User: Bye bye.
+User: Thank you. Bye bye.",2025-03-30T11:00:00,Asia/Singapore,voice_wants_call_back,2025-03-31T09:00:00,voice_wants_call_back,,2025-03-31T18:00:00,False,"[""Adversarial prompting flagged issue: The user states 'No. Sorry. Can you call back another day?' which could imply a desire for a callback on a different day. However, the lack of a specific day provided and the briefness of the interaction could also suggest that the user may not be genuinely interested and simply deflecting the conversation. Additionally, the user's repeated 'thank you' and 'bye bye' can be interpreted as a polite closure rather than a genuine openness to further communication. Hence, while it seems like they are asking for a call back, the overall interaction lacks clear intent and might better fit 'voice_not_interested' or 'voice_unknown' due to ambiguity in the request.""]","{'consistent': True, 'summary': 'The user initially expresses that they do not have time to chat and asks the agent to call back another day.'}","{'is_wrong': True, 'reasoning': ""The user states 'No. Sorry. Can you call back another day?' which could imply a desire for a callback on a different day. However, the lack of a specific day provided and the briefness of the interaction could also suggest that the user may not be genuinely interested and simply deflecting the conversation. Additionally, the user's repeated 'thank you' and 'bye bye' can be interpreted as a polite closure rather than a genuine openness to further communication. Hence, while it seems like they are asking for a call back, the overall interaction lacks clear intent and might better fit 'voice_not_interested' or 'voice_unknown' due to ambiguity in the request.""}","{'is_sound': True, 'reason': ""The user explicitly requested a callback by stating 'Can you call back another day?' which clearly indicates a desire for future communication.""}"
+3,"User: Big o mum. Is mid
+Agent: Hi there! This is David from Domer College. Do you have 30 seconds to chat?
+Agent: No problem if now isn’t a good time! When would be better for me to call you back?
+User: The three
+Agent: Got it! I'll give you a call back at 3 p.m. today. Talk to you then!
+Agent: I'll take that as a confirmation. I'll call you back at 3 p.m.
+User: (inaudible speech)
+Agent:  today. Speak soon!",2025-04-26T12:23:16,Europe/London,voice_wants_call_back,2025-04-26T15:00:00,voice_wants_call_back,,2025-04-26T15:00:00,False,"[""Adversarial prompting flagged issue: The user's response of 'The three' could be interpreted in several ways. While it suggests a time for a callback, it is ambiguous whether the user is confirming a callback request or simply indicating an impractical time. The phrase 'Big o mum. Is mid' earlier in the transcript indicates potential confusion or disinterest, which could cast doubt on their absolute willingness to schedule a callback. Additionally, the inaudible speech at the end could imply hesitation or uncertainty, suggesting that the user may not be fully engaged or consenting to the callback arrangement. It would be reasonable to consider this as potentially 'voice_unknown' due to the lack of clarity in user intent.""]","{'consistent': True, 'summary': 'The user provides a specific time (3 p.m.) for a callback, confirming their willingness to continue the conversation.'}","{'is_wrong': True, 'reasoning': ""The user's response of 'The three' could be interpreted in several ways. While it suggests a time for a callback, it is ambiguous whether the user is confirming a callback request or simply indicating an impractical time. The phrase 'Big o mum. Is mid' earlier in the transcript indicates potential confusion or disinterest, which could cast doubt on their absolute willingness to schedule a callback. Additionally, the inaudible speech at the end could imply hesitation or uncertainty, suggesting that the user may not be fully engaged or consenting to the callback arrangement. It would be reasonable to consider this as potentially 'voice_unknown' due to the lack of clarity in user intent.""}","{'is_sound': True, 'reason': 'The user indicated a specific time for a callback (3 p.m.), which confirms their request for a follow-up call.'}"
+4,"Agent: Hi John, I'm David, an AI calling from Global College. Do you have 30 seconds to speak?
+User: Yes.
+Agent: Great! I wanted to check if you're still interested in the 3-Year Bachelor of Arts in Business program starting in October 2025 at Global College?
+User: I'm in high school now, I'm not interested right now.
+Agent: Got it, John. Since you're still 
+User: So it'll be 
+Agent: in high school, it 
+User: next year.
+Agent: I see. The program also has an intake in October 2026, so you can apply for that next year. Is there anything you'd like to know about the program or Global College in general?
+User: Don't have a question in mind right now.
+Agent: No problem at all! If anything comes up later, feel free to reach out. Thanks for your time, John, and have a great day!
+User: Thank you.
+Agent: You're ",2025-04-26T12:23:16,Europe/London,voice_wants_call_back,2026-01-01T09:00:00,voice_not_interested,,,False,"[""Adversarial prompting flagged issue: The user's response of 'I'm not interested right now' could imply a temporary disinterest due to their current status in high school rather than a definitive refusal towards the program or the university in the future. This expression of disinterest might leave open the possibility that they could be interested later when they are ready to apply. Additionally, the user did not outright reject the program but instead referenced their current situation, which could be construed as conditional interest. Therefore, the classification as 'voice_not_interested' may overlook this nuance and the potential for future interest.""]","{'consistent': True, 'summary': 'The user, John, confirms he is currently in high school and expresses that he is not interested in enrolling in the Bachelor of Arts in Business program right now. While he acknowledges a future intake opportunity, he does not have any immediate questions or interest in the program.'}","{'is_wrong': True, 'reasoning': ""The user's response of 'I'm not interested right now' could imply a temporary disinterest due to their current status in high school rather than a definitive refusal towards the program or the university in the future. This expression of disinterest might leave open the possibility that they could be interested later when they are ready to apply. Additionally, the user did not outright reject the program but instead referenced their current situation, which could be construed as conditional interest. Therefore, the classification as 'voice_not_interested' may overlook this nuance and the potential for future interest.""}","{'is_sound': True, 'reason': ""The user explicitly stated they are not interested in the program at this time, which aligns with the classification of 'voice_not_interested'.""}"
+5,"User: Hello?
+Agent: Hi Xavier, this is James from Kaplan. Do you have a minute to chat?
+User: (inaudible speech)
+Agent: Are you still there, Xavier? Do you have a moment to chat?
+User: I I I'm in a meeting.
+Agent: No problem at all! When would be a better time for me to call you back?
+User: Maybe the afternoon.
+Agent: Got it! I will give you a call back this afternoon. Have a great meeting, 
+User: Okay. Thanks.
+Agent: Shelia! Talk soon.",2025-06-07T10:24:15,Asia/Singapore,voice_wants_call_back,2025-06-07T12:00:00,voice_wants_call_back,,2025-06-07T15:00:00,False,"[""Adversarial prompting flagged issue: While the user suggests they may be available in the afternoon, the phrase 'Maybe the afternoon' introduces ambiguity regarding their willingness for a callback. It could imply uncertainty, as the user did not explicitly request a call back but merely suggested a time when they might be available. Additionally, the initial indication of being 'in a meeting' might suggest they are not actually interested in pursuing the conversation at all, leaning towards a possible 'voice_not_interested' classification depending on tone and intent.""]","{'consistent': True, 'summary': 'The user, Xavier, indicates that he is currently in a meeting and requests a callback in the afternoon, confirming the need for follow-up.'}","{'is_wrong': True, 'reasoning': ""While the user suggests they may be available in the afternoon, the phrase 'Maybe the afternoon' introduces ambiguity regarding their willingness for a callback. It could imply uncertainty, as the user did not explicitly request a call back but merely suggested a time when they might be available. Additionally, the initial indication of being 'in a meeting' might suggest they are not actually interested in pursuing the conversation at all, leaning towards a possible 'voice_not_interested' classification depending on tone and intent.""}","{'is_sound': True, 'reason': ""The user explicitly indicated a preference for a callback in the afternoon, aligning with the classification 'voice_wants_call_back'.""}"
+6,"User: Hello?
+Agent: Hi Alan, this is James from Kaplan Singapore. Hope you are doing well! Do you have a minute to chat?
+User: Maybe not now. Can can you call back later?
+Agent: No problem at all, Alan. When would be a good time for me to give you a call back?
+User: Maybe about two PM.
+Agent: Alright, I will give you a call around two this 
+User: Yep. Yeah. Thank 
+Agent: afternoon. If you have any questions 
+User: you.",2025-06-08T10:24:15,Asia/Singapore,voice_wants_call_back,2025-06-08T14:00:00,voice_wants_call_back,,2025-06-08T14:00:00,True,[],"{'consistent': True, 'summary': 'The user expresses that they are not available to talk at the moment and requests a callback later, specifically around 2 PM.'}","{'is_wrong': False, 'reasoning': ""The classification of 'voice_wants_call_back' is appropriate because the user explicitly states they would like the agent to call back later at a specified time ('Maybe about two PM'). There is a clear intention expressed by the user to continue the conversation at a later time, which aligns with the classification. No alternative interpretations suggest a different classification, as the interaction confirms the user's desire for a callback.""}","{'is_sound': True, 'reason': ""The user explicitly requested a callback for a specific time (two PM), which aligns perfectly with the classification of 'voice_wants_call_back'.""}"
+7,"User: Hello?
+Agent: Hi Joel! This is James from Kaplan Singapore. Do you have a minute to chat?
+User: I'm trying to say what right now. I just is this a ZIP?
+Agent: No worries, Joel! Just to clarify, this is not 
+User: Yeah.
+Agent: about a ZIP file. I am calling from Kaplan Singapore to follow up on your interest in studying law with Manchester University. Do you have a moment to chat, or would you prefer I call you back later?
+User: Oh, yeah. Yeah. I think, uh, could you call me back later?
+Agent: Of course, Joel! What time would be good for me to call you back later today, or is there another day that works better for you?
+User: Yeah. Maybe you could call me back on Thursday because I'm free anytime that day.
+Agent: Great, thanks for letting me know! On Thursday, I can give 
+User: Okay.
+Agent: you a call at a time that suits you. Would you prefer morning, around lunchtime, or in the afternoon?
+User: Morning will be good.
+Agent: Perfect, I will give you a call on Thursday morning. If you have any questions in the meantime, just let me know. Looking forward to speaking with you then!
+User: Okay.
+User: you.
+Agent: Alright, Ariffin. Have a great day and I will catch you on Thursday morning. Take care!",2025-06-10T09:02:00,Asia/Singapore,voice_wants_call_back,2025-06-12T09:00:00,voice_wants_call_back,,2025-06-12T09:00:00,True,[],"{'consistent': True, 'summary': 'The user, Joel, is engaged in a conversation with an agent from Kaplan Singapore. When asked about their interest in studying law, Joel requests a callback on Thursday morning, indicating they are unable to talk at the moment but wish to continue the conversation later.'}","{'is_wrong': False, 'reasoning': ""The classification 'voice_wants_call_back' is accurate as the user explicitly requests a callback at a later time, specifying Thursday as a preference. However, there is some ambiguity in the user's earlier reply, 'I'm trying to say what right now. I just is this a ZIP?' This statement could indicate confusion or a lack of clarity regarding the nature of the call, but it does not negate the explicit request for a callback. Thus, while there are subtle misunderstandings in the initial interaction, they do not change the classification.""}","{'is_sound': True, 'reason': ""The user explicitly requested a callback by stating 'could you call me back later?' and confirmed a specific time for the callback on Thursday morning.""}"
+8,"User: Hello?
+Agent: Hi Vivek, this is James from Kaplan Singapore. Do you have a minute to 
+Agent: chat?
+User: Yeah. Hello, I think.
+User: I'm missing my call, Tyler. Who's speaking?
+User: you call me after maybe five o'clock?
+Agent: Thanks for letting me know, Vivek. I am James from 
+User: Yeah.
+Agent: Kaplan Singapore, just following up on your interest in the Information Technology degree with Bristol University. No worries about the timing—what time after five works best for you for a quick call back?
+User: Or lunchtime?
+User: is 
+Agent: Sure 
+User: also okay if you call about one one one o'clock, one thirty?
+Agent: Alright, 
+User: But it's not a 
+Agent: Vivek. I can 
+User: government course, ma'am. That that's why. We'll be finishing off the full stack junior course with transition Singapore.
+User: This week.
+Agent: Thanks for sharing, Vivek. You are right, the 
+User: Yeah. And
+Agent: Information Technology degree with Kaplan and Bristol University is not a government-funded course, so SkillsFuture credits cannot be used. But we do offer education grants and flexible payment options to help with fees.
+
+Since you are finishing your full stack junior course this week, would you like me to call you back after you are done, or would you prefer a call during 
+User: Okay.
+User: Yeah. I think that'd be the best thing.
+User: Yeah. That'd be that'd be best. I mean, I this It's it's the part that I wanted to look into cybersecurity.
+User: but if you're looking at the best bachelor's degree, right, there's also options there are options from NTU also for me because I'm a single born here. So it comes from a PACE. I think, p a c e, thing where they actually offered me something because I'm I'm not I'm I'm unemployed at this moment.
+Agent: That 
+User: So NTU, 
+Agent: makes sense, Vivek.
+User: actually. Yeah. Correct. So they will speak more maybe at two estimates. You mean, maybe next week?
+Agent: Got it, Vivek. Sounds like you are 
+User: Yeah.
+Agent: weighing your options between NTU and Kaplan for your next step in cybersecurity, especially since NTU has some support 
+User: Yeah. Correct. M q will definitely be the first option.
+User: think my father-in-law in about billiard, basically. Even though I came from Nagang Poly before my before my NS and all that. You know? So I think it makes sense. I'm forty two years of age, so I have to keep my my children be happy also. Yeah. But I just want to know more about the cybersecurity in terms of it is being heavily funded How much do I have to, you know, come out of my pocket?
+User: that's that's one of the most important thing. Mean, being a brave enough a expert dinner for the house, you know, behind the where you you know, we what what how much money is gonna come up. But the n p u one, the parent they bought something which is much more lucrative.
+User: Because, you know, since you do you don't have a job, I think they they they allow me to use CPF or something, but I don't don't don't question me yet because I haven't really go in and speak with them more, but they told me that I am because I came I came from HR background. Over the years.
+Agent: Thanks for sharing all that, Vivek. I totally get where 
+User: Yeah.
+Agent: you are coming from—cost is a huge factor, especially when you are supporting your family and looking for the best value.
+
+For the Information Technology degree at Kaplan, SkillsFuture and CPF cannot be used, but there are education grants, study loans, and 0% instalment plans to help with fees. The exact amount you will need to pay depends on the programme, and your advisor can break down all the costs and payment options for you.
+
+Would you like me to arrange a call with a Kaplan advisor next week, maybe around 2 PM, so you can get all the details and compare your options?
+User: Okay.
+User: Okay.
+User: Okay. So I I also believe you one more thing. It's not a waste waste people's time because people's time is, of course, an essence for me too.
+User: me 
+Agent: Absolutely, 
+User: finish up this this course first. If you can follow-up with me next Monday or Tuesday, Jamie, because next week is this Friday, is our submission for capstone.
+User: And then the following week would be my interviews with companies like Tata and all that. Let's see whether I'll end the job or not.
+User: I am hopeful. And at the same time, if it doesn't work that way, then I will have to look at, you know, growing myself further by doing you know, of course, I do some ad hoc with with with with companies to to sustain. So let's just speak on Monday or Tuesday. I think Tuesday will be the best thing.
+User: Next Tuesday.
+Agent: Thanks for sharing, Vivek. That sounds like a solid 
+User: No problem. 
+Agent: plan—let us see how things go with your interviews first. I will follow up with you 
+User: Sure.
+Agent: Great, Vivek. I will give you a call next Tuesday to check in and see how things are going. In the meantime, if you 
+User: Thank you, 
+Agent: have any questions or 
+User: sir. Yeah. No. No. No. I mean, we no questions for now.
+Agent: You are most 
+User: Hello? Yeah.
+Agent: welcome, Vivek. All the best for your capstone and interviews—hope everything goes well! I will catch up with you next Tuesday. Take care and have a good week 
+User: Yes. Yes. Thanks, David. Yes. You have a good day. You too.
+User: be to ahead to you too. Thanks thanks for the call. Appreciate it. Bye.
+Agent: Thank you, Vivek. Take care and all the best with everything. Goodbye!",2025-06-16T09:48:00,Asia/Singapore,voice_interested,2025-06-24T09:00:00,voice_wants_call_back,,2025-06-24T14:00:00,False,"[""Adversarial prompting flagged issue: While Vivek does indicate a preference for a callback, his overall conversation suggests a more nuanced situation. He doesn't explicitly express straightforward interest in Kaplan's programs, nor does he state he is already signed up or in contact with an advisor. He discusses other educational options (NTU) and expresses concerns about funding. This could imply a lack of strong interest in Kaplan and a weighing of options. The expressed intent for a callback may not reflect genuine interest in Kaplan but rather a need to address his current educational situation. Hence, the classification as 'voice_wants_call_back' overlooks the complexity of his response, and a more appropriate classification might be 'voice_unknown' or even 'voice_no_action' if he is already in the process of engagement with a different institution.""]","{'consistent': True, 'summary': 'The user, Vivek, is engaged in a conversation with the agent about their interest in pursuing a degree in cybersecurity, weighing options between NTU and Kaplan. Vivek requests the agent to follow up with a call on Tuesday after finishing their current course and preparing for job interviews, indicating a preference for a callback to discuss further details.'}","{'is_wrong': True, 'reasoning': ""While Vivek does indicate a preference for a callback, his overall conversation suggests a more nuanced situation. He doesn't explicitly express straightforward interest in Kaplan's programs, nor does he state he is already signed up or in contact with an advisor. He discusses other educational options (NTU) and expresses concerns about funding. This could imply a lack of strong interest in Kaplan and a weighing of options. The expressed intent for a callback may not reflect genuine interest in Kaplan but rather a need to address his current educational situation. Hence, the classification as 'voice_wants_call_back' overlooks the complexity of his response, and a more appropriate classification might be 'voice_unknown' or even 'voice_no_action' if he is already in the process of engagement with a different institution.""}","{'is_sound': True, 'reason': ""The user explicitly expresses a desire for a follow-up call by stating, 'let us see how things go with your interviews first. I will follow up with you next Monday or Tuesday,' and later confirms a preferred time, indicating clear intent for a callback.""}"
+9,"User: Hello?
+Agent: Hi 
+User: Hello?
+Agent: Stefanie Jane, this is James from Kaplan Singapore. Hope you are doing well! Do you have a minute to chat?
+User: You Sorry. I'm I'm in a meeting at the moment.
+User: Can can 
+Agent: No worries at all, 
+User: you try me a bit later?
+User: Thanks. 
+User: Bye.
+Agent: Of course, Stefanie!",2025-06-16T14:00:00,Asia/Singapore,voice_wants_call_back,2025-06-16T14:00:00,voice_wants_call_back,,2025-06-16T18:00:00,False,"[""Adversarial prompting flagged issue: The user's response 'you try me a bit later?' can be interpreted in multiple ways. While it appears to imply a desire for a follow-up call, the phrasing is casual and non-committal. The user doesn't explicitly request a callback; they simply mention they are in a meeting and suggest the agent try again later. It's also possible they may not genuinely want a follow-up but are merely trying to end the call politely while being unavailable at the moment. Thus, classifying this as 'voice_wants_call_back' may overlook the ambiguity in the user's intent.""]","{'consistent': True, 'summary': 'The user indicates they are currently in a meeting and asks the agent to call back later.'}","{'is_wrong': True, 'reasoning': ""The user's response 'you try me a bit later?' can be interpreted in multiple ways. While it appears to imply a desire for a follow-up call, the phrasing is casual and non-committal. The user doesn't explicitly request a callback; they simply mention they are in a meeting and suggest the agent try again later. It's also possible they may not genuinely want a follow-up but are merely trying to end the call politely while being unavailable at the moment. Thus, classifying this as 'voice_wants_call_back' may overlook the ambiguity in the user's intent.""}","{'is_sound': True, 'reason': ""The user clearly stated they were in a meeting and requested the agent to try contacting them later, which aligns with the classification of 'voice_wants_call_back'.""}"
+10,"User: Hello?
+Agent: Hi Fadly! This is James from Global College. Do you have a quick minute to chat?
+User: Hello?
+Agent: Hi Fadly! Can you hear me? This is James from Global College.
+User: Hi. Yes. Good. Hi, Jimson.
+Agent: Ah, close! It’s James here. So, Fadly, are you still interested in pursuing further studies with Global College?
+User: Uh, yeah. But not at the moment. We have some stuff tied up. For the next few months.
+Agent: Got it, Fadly. Sounds like you’ve got a lot on your plate right now. When do you think might be a better time for us to reconnect about this? Maybe in a few months?
+User: Yeah. Upon looking at it, maybe, uh, maybe next year.
+Agent: Alright, next year sounds good! Would you like me to reach out early 
+User: Thank you.
+Agent: You're welcome, Fadly! I'll reach out early next year to follow up. Take care and have a great day!
+User: Thank you.
+User: You too. Bye.
+User: 
+Agent: Thanks, Fadly! Bye 
+",2024-12-14T09:07:40,Asia/Singapore,voice_wants_call_back,2025-01-01T09:00:00,voice_interested,,,False,"[""Consistency check failed: The user, Fadly, acknowledges interest in pursuing studies at Global College but indicates that it's not the right time for him currently due to other commitments. He suggests a follow-up conversation might be better suited for next year."", ""Adversarial prompting flagged issue: The earlier classification of 'voice_interested' may be misleading due to the user’s explicit indication of not being ready to pursue studies at the moment. While the user acknowledges interest by saying 'Uh, yeah,' it is immediately followed by 'But not at the moment,' where the user clarifies that they have other commitments and suggests a follow-up next year. This ambiguity indicates a lack of immediate interest or action, rather than an affirmative interest in proceeding with the course right now."", ""Meta-model flagged issue: The user expressed a lack of immediate interest, stating 'But not at the moment' and mentioning they have 'some stuff tied up' for the next few months. While they didn't completely rule out future interest, the context indicates the user is not currently interested in pursuing studies.""]","{'consistent': False, 'summary': ""The user, Fadly, acknowledges interest in pursuing studies at Global College but indicates that it's not the right time for him currently due to other commitments. He suggests a follow-up conversation might be better suited for next year.""}","{'is_wrong': True, 'reasoning': ""The earlier classification of 'voice_interested' may be misleading due to the user’s explicit indication of not being ready to pursue studies at the moment. While the user acknowledges interest by saying 'Uh, yeah,' it is immediately followed by 'But not at the moment,' where the user clarifies that they have other commitments and suggests a follow-up next year. This ambiguity indicates a lack of immediate interest or action, rather than an affirmative interest in proceeding with the course right now.""}","{'is_sound': False, 'reason': ""The user expressed a lack of immediate interest, stating 'But not at the moment' and mentioning they have 'some stuff tied up' for the next few months. While they didn't completely rule out future interest, the context indicates the user is not currently interested in pursuing studies.""}"
+11,"User: Hello?
+Agent: Hi Jennifer! This is James from Kaplan. Do you have a quick minute to chat?
+User: Yes. So is it regarding?
+Agent: It's about your interest in studying the Bachelor of Business in Accounting at Bath University. Are you still keen on pursuing 
+User: Okay.
+Agent: this degree?
+User: Yes. I am. And I believe I think Mary reached out to me that there will be an intake in May. Right?
+Agent: Yes, that's right! We have three intakes a year—January, May, and September. May could be a great time to start. Do you have any questions about the program or the next steps?
+User: So far, no. It's just because that I was pregnant, and I just recently delivered. So I didn't have time to actually go through the cost last year.
+Agent: Congratulations on your new baby, Jennifer! That’s such a special time. It’s completely understandable that things got busy.If costs are a concern, we do offer flexible payment plans and even education loans with repayment terms up to 8 years. Would you like me to arrange a call with your advisor to go over the details and help you plan?
+User: I'm I'm good.
+Agent: Got it! Are you still open to continuing your application for the May intake, or would you prefer to wait a bit longer?
+User: I think I'll a bit longer, and I'll decide later on.
+Agent: That makes sense! When would be a good time for me to check back with you—maybe in a few months or closer to the May intake?
+User: Maybe in a few months? Maybe we'll do much?
+Agent: Sure, I can follow up with you in a few months. How about I reach out around March? Would that work for you?
+User: Yes.
+Agent: Perfect! I’ll check back with you in March then. In the meantime, if you have any questions or need help, feel free to reach out. Take care, and enjoy this special time with your little one! Goodbye for now!
+User: Thank you. Bye bye.
+Agent: Left the conversation on a 
+",2024-11-08T11:57:40,Asia/Singapore,voice_wants_call_back,2025-03-01T09:00:00,voice_wants_call_back,,2025-03-03T18:00:00,False,"[""Adversarial prompting flagged issue: The classification as 'voice_wants_call_back' may overlook the subtleties in the user's responses. While the user indirectly implies they are not ready to commit to the course immediately ('I think I'll wait a bit longer, and I'll decide later on'), they also express uncertainty about when they would want a follow-up call. The user's indecision could indicate a lack of strong interest at this time rather than a clear request for a follow-up. Furthermore, the phrase 'I'm good' could be interpreted as a polite way of declining further information or discussions at this time without explicitly requesting a callback. Therefore, the classification might be more appropriately categorized as 'voice_not_interested' or 'voice_unknown,' as the user may not have a strong interest in pursuing the course now, contrary to the classification that assumes a desire for future engagement.""]","{'consistent': True, 'summary': 'The user, Jennifer, has expressed interest in studying the Bachelor of Business in Accounting at Bath University and confirms her intention to consider continuing her application for the May intake, but prefers to take some time to decide. She agrees to a follow-up call in a few months, indicating she wants to be contacted later.'}","{'is_wrong': True, 'reasoning': ""The classification as 'voice_wants_call_back' may overlook the subtleties in the user's responses. While the user indirectly implies they are not ready to commit to the course immediately ('I think I'll wait a bit longer, and I'll decide later on'), they also express uncertainty about when they would want a follow-up call. The user's indecision could indicate a lack of strong interest at this time rather than a clear request for a follow-up. Furthermore, the phrase 'I'm good' could be interpreted as a polite way of declining further information or discussions at this time without explicitly requesting a callback. Therefore, the classification might be more appropriately categorized as 'voice_not_interested' or 'voice_unknown,' as the user may not have a strong interest in pursuing the course now, contrary to the classification that assumes a desire for future engagement.""}","{'is_sound': True, 'reason': 'The user explicitly indicated they would prefer to have the agent check back with them in a few months, showing an interest in future communication rather than a disinterest in the course or university.'}"
+12,"User: Hello?
+User: Hello?
+Agent: Hi there! This is James from Kaplan. Do you have a quick minute to chat?
+User: Uh, what is the
+Agent: Hi! This is James from Kaplan. I’m following up on your interest in pursuing a diploma with us. Are you still interested in furthering your studies?
+User: Uh, no.
+Agent: Oh, I see. Can I ask what led you to change your mind? Was it about the cost, time commitment, or something else?
+User: Oh, something else.
+Agent: Got it. Would you mind sharing what it is? Maybe I can help address your concern.
+User: I think for now, uh, look. Because there's no Time to study.
+Agent: I understand, balancing studies with everything else can be tough. If it helps, our diploma programs are designed with flexibility in mind, offering a mix of face-to-face and online learning.Would you like me to follow up with you in a few months when things might be less hectic?
+User: Okay.
+Agent: Great! When would be a good time for me to reach out again? Maybe in three months, or later in the year?
+User: Oh, we really did the
+Agent: No problem! I'll make a note to follow up with you later. If you ever have any questions in the meantime, feel free to reach out. Have a great day!
+User: Thank you.
+Agent: You're welcome! Take 
+",2025-01-04T12:46:11,Asia/Singapore,voice_wants_call_back,2025-04-01T09:00:00,voice_not_interested,,,False,"[""Adversarial prompting flagged issue: While the user did explicitly state 'no' when asked about their interest in furthering their studies, the context and subsequent exchange suggest a layer of ambiguity. The phrase 'for now, uh, look. Because there's no time to study' indicates a potential interest that is contingent upon their current circumstances. The user did not completely rule out future interest, as they agreed to a follow-up in a few months. This suggests that the user might not be entirely 'not interested' but rather facing a temporary obstacle, meriting a classification closer to 'voice_wants_call_back'.""]","{'consistent': True, 'summary': 'The user explicitly states they are not interested in pursuing further studies at the moment due to lack of time. They agree to a follow-up in a few months.'}","{'is_wrong': True, 'reasoning': ""While the user did explicitly state 'no' when asked about their interest in furthering their studies, the context and subsequent exchange suggest a layer of ambiguity. The phrase 'for now, uh, look. Because there's no time to study' indicates a potential interest that is contingent upon their current circumstances. The user did not completely rule out future interest, as they agreed to a follow-up in a few months. This suggests that the user might not be entirely 'not interested' but rather facing a temporary obstacle, meriting a classification closer to 'voice_wants_call_back'.""}","{'is_sound': True, 'reason': ""The user explicitly stated they are not interested in furthering their studies at the moment, which aligns with the classification of 'voice_not_interested'.""}"
+13,"User: Hello?
+Agent: Hi Charlene! This is James from Kaplan Singapore.
+User: Yeah. Hi.
+Agent: Hi! Do you have a quick minute to chat?
+User: You're from where, Kaplan?
+Agent: Yes, that's right! I'm from Kaplan Singapore. I’m following up on your interest in studying with us. Do you have a moment to chat?
+User: Oh, okay. Um, not now. It's actually for my son.
+Agent: Got it, no problem at all! When would be a better time for me to call back and discuss 
+User: Yes.
+Agent: this with you?
+User: That's okay. I'll reach out when I'm ready.
+Agent: Alright, no problem! Feel free to reach out anytime.
+User: Yeah. Thank you too.
+User: Yes. Thanks.
+Agent: You're very welcome! Have a great day ahead!
+User: Bye.
+Agent: Bye! Take care!
+",2025-01-04T12:46:11,Asia/Singapore,voice_no_action,,voice_unknown,,,False,"['Consistency check failed: The user indicates that they are not interested in the call at the moment, as it is for their son, and mentions they will reach out when ready, which suggests a clear intent regarding future communication.', ""Adversarial prompting flagged issue: The earlier classification of 'voice_unknown' may not accurately reflect the user's clear indication that they would reach out when ready. While they didn't express explicit interest in the course or university, the phrase 'I'll reach out when I'm ready' implies a potential future interest rather than disinterest. This could suggest a category closer to 'voice_wants_call_back' in terms of unintended positive engagement."", ""Meta-model flagged issue: The user explicitly stated that they will reach out when they're ready, indicating a future intent to engage, which fits 'voice_wants_call_back'. The original classification of 'voice_unknown' does not accurately reflect the user's expressed sentiment.""]","{'consistent': False, 'summary': 'The user indicates that they are not interested in the call at the moment, as it is for their son, and mentions they will reach out when ready, which suggests a clear intent regarding future communication.'}","{'is_wrong': True, 'reasoning': ""The earlier classification of 'voice_unknown' may not accurately reflect the user's clear indication that they would reach out when ready. While they didn't express explicit interest in the course or university, the phrase 'I'll reach out when I'm ready' implies a potential future interest rather than disinterest. This could suggest a category closer to 'voice_wants_call_back' in terms of unintended positive engagement.""}","{'is_sound': False, 'reason': ""The user explicitly stated that they will reach out when they're ready, indicating a future intent to engage, which fits 'voice_wants_call_back'. The original classification of 'voice_unknown' does not accurately reflect the user's expressed sentiment.""}"
+14,"User: Hello?
+Agent: Hi there! This is James from Kaplan.
+User: Hi.
+Agent:  Do you have a quick minute to chat?
+User: Hi, 
+Agent: Hi!
+User: Jid. Yeah.
+User: Hi, James. Can 
+Agent: Great! I just 
+User: you hear me?
+Agent: Yes, I can hear you perfectly! Thanks for confirming.
+User: Okay. 
+Agent:  Are you still interested in pursuing the Foundation Diploma with Kaplan?
+User: Oh, not quite. I mean, not in a moment, actually.
+Agent: Got it, no problem at all. When would be a better time for me to call you back?
+User: To be honest, I I just completed a a Uh, a vocational course. So
+Agent: Ah, 
+User: it might 
+Agent: I see!
+User: not be anytime near if you just want me to take up that that fundamental cough. Diploma cost. Yeah.
+Agent: Got it, it sounds like you're not looking to start something new right away. Would you like me to follow up with you in a few months, or maybe next year, to see if you're ready then?
+User: Yeah. Because the thing is, um, um, I just I just I just pick up a a new skill. So It might not work for me in terms of my current, uh, My ticket size.
+User: To 
+Agent: That makes total 
+User: actually pick up Sorry. What's that?
+Agent: That makes total sense! It sounds like you're focusing on your 
+User: Yep. 
+Agent: new skill for now, which is great. How about I check back with you in a 
+User: Yeah.
+Agent: Alright, no problem! When would be a good time for me to follow up—maybe in six months or next year?
+User: How many next year?
+Agent: Sure! Would you like me to reach out early next year, maybe around January or February? Or later in the year?
+User: Maybe they didn't know you. Yeah.
+Agent: No worries! How about I check back with you around mid-next year, say June or July? Would that work for you?
+User: Yep.
+Agent: Perfect! I'll follow up with you around June or July next year. In the meantime, if you have any questions, feel free to reach out. Have a great day ahead!
+User: Okay.
+Agent: Alright, take care and talk to you next year. Bye for now!
+",2025-01-04T12:46:11,Asia/Singapore,voice_wants_call_back,2026-06-01T09:00:00,voice_wants_call_back,,2025-07-04T18:00:00,False,"[""Adversarial prompting flagged issue: The user's statements suggest a lack of immediate interest in the Foundation Diploma, and while they agree to a follow-up, they do so in a context where they have just completed a vocational course and express uncertainty about pursuing new studies soon. They do not explicitly state a request for a callback; instead, they seem to be avoiding commitment. The phrase 'it might not work for me' implies they are not ready to continue, which could lead to the interpretation of 'voice_not_interested'. Therefore, the classification of 'voice_wants_call_back' may overlook the nuance of the user's reluctance to engage further at this moment.""]","{'consistent': True, 'summary': 'The user expressed that they are not interested in pursuing the Foundation Diploma at the moment due to recently completing a vocational course and focusing on a new skill. They agreed to a follow-up call next year, specifically around June or July.'}","{'is_wrong': True, 'reasoning': ""The user's statements suggest a lack of immediate interest in the Foundation Diploma, and while they agree to a follow-up, they do so in a context where they have just completed a vocational course and express uncertainty about pursuing new studies soon. They do not explicitly state a request for a callback; instead, they seem to be avoiding commitment. The phrase 'it might not work for me' implies they are not ready to continue, which could lead to the interpretation of 'voice_not_interested'. Therefore, the classification of 'voice_wants_call_back' may overlook the nuance of the user's reluctance to engage further at this moment.""}","{'is_sound': True, 'reason': ""The user explicitly communicated that they are not currently interested in pursuing the course but agreed to a follow-up call in the future. This aligns with the classification of 'voice_wants_call_back'.""}"
+15,"User: Hello?
+Agent: Hi Tiffany! This is James from Kaplan. Do you have a quick minute to chat?
+User: Okay.
+Agent: Great! I just wanted to check if you're still interested in pursuing the MBA program at Warwick University?
+User: Uh, currently, no.
+Agent: Oh, I see. Can I ask what made you change your mind? Is it about the cost, time commitment, or something else?
+User: Yeah. Yeah. Because, uh, I'm the nouns because I working as a accountant. So now currently, uh, I'm taking the one of the course called, uh, this IFRS. So currently, I'm not available yet. Maybe after this call, then I may consider it.
+Agent: Got it, Tiffany. It sounds like you're focusing on your IFRS course right now, which makes sense. When do you 
+User: Yes. Because, you know, I'm as a account. That's all I this is a more relevant to me. So I study relevant to my one. But I mean, I don't know if it's not relevant, but I'm while while walking, and then the current I'm thinking that this, uh, the cost is more really And I
+Agent: I understand, Tiffany. It sounds like you're prioritizing what's most relevant to your current role as an accountant, which is totally fair. The MBA could still be a great option for the future if you're looking to expand your career opportunities.Would you like me to follow up with you 
+User: Yes.
+Agent: in a few months, or when you're done with your IFRS course?
+User: Yeah. So the one is only, like because for me, I know I start paying for your cost. So the wife keep preparing for the June exam. So I don't I think after June only, then I may think for the MBA.
+Agent: Got it, Tiffany. It makes sense to focus on your June exam first. I’ll make a note to follow up with 
+User: Yeah.
+Agent: you after June to discuss the MBA. Best of luck with your IFRS 
+User: Okay. Okay.
+Agent: Thanks, Tiffany! Take care, and 
+User: Okay.
+Agent: I’ll reach out after 
+User: Okay. K. Bye bye.
+Agent: Bye, Tiffany! All the best!
+",2024-12-07T10:58:00,Asia/Singapore,voice_wants_call_back,2025-07-01T09:00:00,voice_wants_call_back,,2025-06-07T18:00:00,False,"[""Adversarial prompting flagged issue: The user's stated intent is somewhat ambiguous. While they did agree to a follow-up after their IFRS course, their reasons for not being currently interested and the conditions under which they might consider the MBA in the future aren't completely clear. The user expresses that they are not available 'currently' due to their IFRS course, which might indicate a temporary pause rather than a lack of interest in the MBA program altogether. Furthermore, they mention it may become relevant after June, which suggests that they have not entirely dismissed the option of pursuing the MBA, only delaying their decision. Therefore, classifying this interaction solely as 'voice_wants_call_back' may overlook the user's nuanced position concerning their interest.""]","{'consistent': True, 'summary': 'The user, Tiffany, initially states she is not interested in pursuing the MBA program due to her current commitment to an IFRS course and concerns about cost. However, she expresses openness to considering the MBA after her exam in June and asks for a follow-up call at that time.'}","{'is_wrong': True, 'reasoning': ""The user's stated intent is somewhat ambiguous. While they did agree to a follow-up after their IFRS course, their reasons for not being currently interested and the conditions under which they might consider the MBA in the future aren't completely clear. The user expresses that they are not available 'currently' due to their IFRS course, which might indicate a temporary pause rather than a lack of interest in the MBA program altogether. Furthermore, they mention it may become relevant after June, which suggests that they have not entirely dismissed the option of pursuing the MBA, only delaying their decision. Therefore, classifying this interaction solely as 'voice_wants_call_back' may overlook the user's nuanced position concerning their interest.""}","{'is_sound': True, 'reason': ""The user explicitly indicated that they would like to be followed up with after completing their IFRS course, which aligns with the classification of 'voice_wants_call_back'.""}"
+16,"User: Hello?
+Agent: Hi Siti! This is James from Kaplan. Do 
+User: Say 
+Agent: you have a quick minute to chat?
+User: again?
+Agent: Hi Siti, this is James from Kaplan Singapore. Do you have a moment to chat?
+User: Yes.
+Agent: Great! I wanted to check if you are still interested in pursuing the Bachelor of Marketing degree at Global University?
+User: It's Because I still need to check on my ABL that security, may I know when is the next Next, we'll go date to enter.
+Agent: Global University has three intakes each year—in January, May, and September. Would you like me to set up a call with your advisor to discuss this further? They can guide you on the next steps.
+User: Okay. But if were to join, most probably, I will be joining during September.
+Agent: That sounds like a good plan! September gives you plenty of time to prepare. Would you like me to schedule a call with your advisor to discuss your application and any other details?
+Agent: Just checking in—would you like me to arrange a call with your advisor to help you with the September intake and any other questions you might have?
+User: Yes, please.
+Agent: Alright! The available slots for a call with your advisor are 9 AM, 11:30 AM, or 2 PM this Friday. Which one works best for you?
+User: Actually, I'm still working that day, so we engaged. We're working alone, so I don't know one to cover for me.
+Agent: No 
+User: possible?
+Agent: No problem at all! If Friday does not work, we can find another time. Do you have a specific day or time in mind that might suit you better?
+Agent: Take your time, Siti! Let me know whenever you are ready, and we can work out a time that fits your schedule.
+User: Next.
+Agent: Got 
+User: 12:30.
+Agent: it! How about next Monday, February 17th? Let me know what time works best for you, and I can check with your advisor.
+User: Maybe around chocolate tea?
+Agent: I am not sure I understand. Could you clarify what time you mean?
+User: Just a p.
+Agent: Ah, do you mean 2 PM? If so, I can suggest that 
+User: If 
+Agent: time for next Monday, February 17th. Let me know if that works!
+User: It's now 1230
+Agent: Ah, I see! If it is around 12:30 PM that you are looking for, unfortunately, we do not have that exact time available. The closest available slots are 11:30 AM or 2 PM. Would either of those work for you?
+User: Okay. 11:30.
+Agent: Perfect!
+User: 11:30.
+Agent:  I will schedule the call for 11:30 AM this Friday, February 14th. You will receive a calendar invite once it is confirmed. The advisor will give you a call then, so just keep an eye out for it.
+
+Do you have any other questions for now?
+User: Location.
+User: Location.
+Agent: The call will be over the phone, so the advisor will ring you directly at 11:30 AM this Friday. Just make sure your phone is available at that time!Anything else I can help you with?
+User: That's all.
+Agent: Great! The advisor will call you at 11:30 AM this Friday. Have a wonderful day, Siti!
+",2025-02-12T14:03:23,Asia/Singapore,voice_interested,2025-02-14T11:30:00,voice_interested,2025-02-14T11:30:00,,False,"[""Adversarial prompting flagged issue: While the user demonstrates a willingness to engage with the agent and schedule a call with an advisor, their responses are somewhat vague and could be interpreted as tentative or non-committal. The user does not explicitly state interest in the course; instead, they express a conditional intent ('most probably, I will be joining during September'), which indicates uncertainty. Additionally, their questions about scheduling and availability suggest they may not be fully committed. This nuance in their responses could warrant a classification of 'voice_unknown' instead of 'voice_interested', as there is no clear, explicit declaration of interest or decision to enroll.""]","{'consistent': True, 'summary': 'The user, Siti, confirms her interest in pursuing the Bachelor of Marketing degree at Global University and discusses the timeline for her application. She expresses intent to join in September and schedules a call with her advisor for further assistance, indicating ongoing engagement with the process.'}","{'is_wrong': True, 'reasoning': ""While the user demonstrates a willingness to engage with the agent and schedule a call with an advisor, their responses are somewhat vague and could be interpreted as tentative or non-committal. The user does not explicitly state interest in the course; instead, they express a conditional intent ('most probably, I will be joining during September'), which indicates uncertainty. Additionally, their questions about scheduling and availability suggest they may not be fully committed. This nuance in their responses could warrant a classification of 'voice_unknown' instead of 'voice_interested', as there is no clear, explicit declaration of interest or decision to enroll.""}","{'is_sound': True, 'reason': 'The user expressed a willingness to join the program in September, asked about intakes, and agreed to schedule a call with an advisor, indicating interest in the course.'}"
+17,"User: Hello?
+Agent: Hi there! This is James from Kaplan. Do you have a quick minute to chat?
+User: You you are from where, I guess? Sorry.
+Agent: No worries! I’m James, calling from Kaplan Singapore. You had shown interest in studying with us. Do you have a moment to chat?
+User: Oh, yes. Yes. Yes. Yes. Oh, but but now I'm actually engaged. Maybe I call you back, like, See, Uh, next week. Okay?
+Agent: Got it! When next week would be 
+User: Okay. Thank 
+Agent: a good time for me 
+User: you.
+User: Uh, next week, uh, maybe maybe next next Friday at at about 12? Let's say 12 or 1? 12 within 12 to 1.
+Agent: Thanks for letting me know! Unfortunately, I don’t have 
+User: Okay.
+Agent: a slot exactly at 12 or 1 next Friday, but I can offer 11:30 AM instead. Would that work for you?
+User: Should be good now.
+Agent: Great! I’ll arrange for your advisor to call you next Friday at 11:30 AM. You’ll get a calendar invite 
+User: Okay. 
+Agent: once it’s confirmed.
+User: Sure.
+User: Okay then. Thank you so much. Bye.
+",2024-12-27T08:08:21,Asia/Singapore,voice_interested,2025-01-03T11:30:00,voice_wants_call_back,,2025-01-03T11:30:00,True,[],"{'consistent': True, 'summary': 'The user expresses that they are currently engaged and requests to call back next week. They suggest a specific time for the callback and confirm the arrangement.'}","{'is_wrong': False, 'reasoning': ""The classification of 'voice_wants_call_back' is accurate as the user explicitly indicates their intent to call back at a later time, stating they are engaged now and suggesting a specific time for a callback. Although the user expresses a current engagement, they still show interest in arranging further communication with the agent.""}","{'is_sound': True, 'reason': ""The user expressed a desire to call back at a later time, explicitly stating they would contact the agent next week. This aligns with the classification of 'voice_wants_call_back'.""}"
+18,"User: No. Hello?
+Agent: Hi Carrie! This is James from Kaplan. Do you have a quick minute to chat?
+User: Yep.
+Agent: Great! I wanted 
+User: Yes.
+Agent: to check if you're still interested in pursuing a Diploma in Education & Social Sciences with James Cook?
+User: Social, Pfizer. This is did I apply for it actually?
+Agent: It sounds like you're interested in the Social Sciences Diploma, but you're unsure if you've already applied. I don’t have access to your application status, but I can help schedule a call with your advisor to confirm that for you. Would you like me to do that?
+User: Okay. That will be good. Yes.
+Agent: Perfect! We have a few available slots for a call with your advisor: 9 AM, 11:30 AM, or 2 PM next Monday, December 30. Which one works best for you?
+User: Let me see. Monday, um, 7:30 would be fine.
+Agent: The closest available slot to 7:30 PM on Monday is 2 PM. If that doesn’t work, I can check with the advisor if 7:30 PM is possible. Would you like me to do that?
+User: No. No. 2 PM is fine also.
+Agent: Got it! I'll schedule the call for 2 PM next Monday, December 30. Once it's confirmed, you'll receive a calendar invite. The advisor will ring you at that time, so just keep an eye out for the call.
+
+Do you have any other questions 
+Agent: in the meantime?
+User: Okay.
+User: No. No. Not at this moment.
+Agent: Thanks, 
+User: Thank you so much.
+User: Okay. 
+Agent: Thanks 
+User: Bye.
+Agent: Thanks for your time, Carrie! Have a great day ahead. 
+User: Yes. 
+Agent: Bye!
+User: This Okay. Bye.
+",2024-12-27T09:29:50,Asia/Singapore,voice_interested,2024-12-30T14:00:00,voice_interested,2024-12-30T14:00:00,,False,"[""Adversarial prompting flagged issue: The label 'voice_interested' suggests that the user has a clear and explicit interest in the course or university. However, the user's responses indicate a degree of uncertainty and confusion, particularly when they asked, 'did I apply for it actually?' This question raises ambiguity about their actual interest level since it suggests they are unclear about their involvement in the application process. While they agree to schedule a call, this does not inherently signify strong interest in the course itself—rather, it could imply a desire for clarity or confirmation about their application status. Therefore, the classification may overlook their hesitancy and could be more accurately categorized as 'voice_unknown' due to the ambiguity in their intent and limited expressiveness of enthusiasm.""]","{'consistent': True, 'summary': 'The user confirms interest in a Diploma in Education & Social Sciences and is looking to schedule a call with an advisor to clarify their application status. They agree to a time for the call, indicating a desire to continue the conversation about the course.'}","{'is_wrong': True, 'reasoning': ""The label 'voice_interested' suggests that the user has a clear and explicit interest in the course or university. However, the user's responses indicate a degree of uncertainty and confusion, particularly when they asked, 'did I apply for it actually?' This question raises ambiguity about their actual interest level since it suggests they are unclear about their involvement in the application process. While they agree to schedule a call, this does not inherently signify strong interest in the course itself—rather, it could imply a desire for clarity or confirmation about their application status. Therefore, the classification may overlook their hesitancy and could be more accurately categorized as 'voice_unknown' due to the ambiguity in their intent and limited expressiveness of enthusiasm.""}","{'is_sound': True, 'reason': 'The user expressed willingness to schedule a call with an advisor to discuss the Diploma in Education & Social Sciences, indicating interest in the program. The overall conversation suggests that the user is engaged and responsive to inquiries about their educational interests.'}"
+19,"User: Hello?
+Agent: Hi there! This is James from Kaplan. Do you have a quick minute to chat?
+User: I'm sorry. Can you give me a call in at another 1 hour?
+Agent: Sure, I can call you back in an hour. Speak to you then!
+User: Thank you. Yep. Thank you. Bye bye.
+Agent: No problem at 
+",2025-02-17T10:12:10,Asia/Singapore,voice_wants_call_back,2025-02-17T11:00:00,voice_wants_call_back,,2025-02-17T11:12:10,True,[],"{'consistent': True, 'summary': 'The user asks the agent to call back in an hour, indicating a desire for further communication at a later time.'}","{'is_wrong': False, 'reasoning': ""The user's statement, 'Can you give me a call in at another hour?' clearly indicates a request for the agent to call back at a later time. There is no ambiguity in this request; it explicitly falls under the classification of 'voice_wants_call_back'. While the user does express gratitude, it does not negate their clear intent to have the agent return the call. Overall, the classification aligns well with the user's explicit request.""}","{'is_sound': True, 'reason': ""The user explicitly requested a callback in one hour, which aligns with the classification 'voice_wants_call_back'.""}"
+20,"User: Hello?
+Agent: Hi Joel! This is James from PSB Academy Singapore.
+User: Yeah.
+Agent:  Do you have a quick minute to chat?
+User: I'm sorry. I'm in a meeting for training now.
+Agent: No problem at all! When would be a better time for me to call you back?
+User: After 7,
+Agent: Got it! I’ll give you a call after 7 PM today. Have a great training session, Joel!
+User: Thank you.
+Agent: You're welcome! Talk to you later, Joel!
+",2024-11-28T10:10:46,Asia/Singapore,voice_wants_call_back,2024-11-28T19:00:00,voice_wants_call_back,,2024-11-28T19:00:00,True,[],"{'consistent': True, 'summary': 'The user is currently in a training meeting but expresses a desire to be called back after 7 PM, indicating availability for further conversation.'}","{'is_wrong': False, 'reasoning': ""The earlier classification of 'voice_wants_call_back' is accurate because the user explicitly states a preferred time for a callback ('After 7'). There are no apparent misunderstandings; the user's communication is clear in indicating a desire for the agent to call back at a specific time. However, one could argue that there might be ambiguity in whether the user's insistence on being unavailable for a conversation during the meeting implies a lack of interest in pursuing further discussion about the course or university, but this does not negate the clear request for a callback.""}","{'is_sound': True, 'reason': 'The user explicitly requested a callback after 7 PM, indicating a clear intent for follow-up.'}"
+21,"Agent: Hello, this is Santiago
+User: Yes?
+Agent: Hello, this is Santiago, the enrollment advisor at Global University. I'm following up on your interest in the online Bachelor's Degree in Linguistics. Are you still interested in this program?",2024-11-28T10:10:46,America/Mexico_City,voice_immediate_hangup,,voice_unknown,,,False,"[""Consistency check failed: The agent is following up with the user regarding their interest in an online Bachelor's Degree in Linguistics, indicating there was initial interest from the user."", ""Meta-model flagged issue: The user's response 'Yes?' indicates a willingness to engage, suggesting that they might be interested or at least open to discussion about the program, thus it could fit 'voice_interested' more appropriately.""]","{'consistent': False, 'summary': ""The agent is following up with the user regarding their interest in an online Bachelor's Degree in Linguistics, indicating there was initial interest from the user.""}","{'is_wrong': False, 'reasoning': ''}","{'is_sound': False, 'reason': ""The user's response 'Yes?' indicates a willingness to engage, suggesting that they might be interested or at least open to discussion about the program, thus it could fit 'voice_interested' more appropriately.""}"
+22,"User: Hello
+Agent: Hello, am I speaking with",2024-11-28T10:10:46,America/Mexico_City,voice_immediate_hangup,,voice_immediate_hangup,,,False,['Consistency check failed: The user answered the call but did not hang up immediately.'],"{'consistent': False, 'summary': 'The user answered the call but did not hang up immediately.'}","{'is_wrong': False, 'reasoning': ""The transcript indicates an extremely brief interaction where the user does not engage in any meaningful conversation beyond a greeting. However, the classification of 'voice_immediate_hangup' could be questioned if the call was interrupted or if the user was actually considering a response before being cut off. In such a case, the classification could lean toward ambiguity as the user's intention might not be explicit, but given the nature of the interaction, the classification may remain appropriate.""}","{'is_sound': True, 'reason': ""The user hung up abruptly right after the greeting without providing any response, which fits the classification of 'voice_immediate_hangup'.""}"
+23,"User: Hello?
+Agent: Hi Amelia! This is James from Kaplan. Do you have a minute to chat?
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_unknown,,,False,"['Consistency check failed: The user answers the call, indicating they are available to chat, but there is no clear intent or interest expressed regarding the course or university.', ""Adversarial prompting flagged issue: The classification of 'voice_unknown' may overlook the context of the call. The user, Amelia, responds with 'Hello?' indicating she is open to communication, but the classification doesn't account for the agent addressing her directly and initiating a conversation. Potential misunderstandings might arise if Amelia is actually interested in the course but did not explicitly express it in this part of the conversation, or if she is unsure about the nature of the call. The response can indicate curiosity or a willingness to engage rather than indifference or lack of interest, potentially aligning more closely with a classification of 'voice_interested' if further context existed.""]","{'consistent': False, 'summary': 'The user answers the call, indicating they are available to chat, but there is no clear intent or interest expressed regarding the course or university.'}","{'is_wrong': True, 'reasoning': ""The classification of 'voice_unknown' may overlook the context of the call. The user, Amelia, responds with 'Hello?' indicating she is open to communication, but the classification doesn't account for the agent addressing her directly and initiating a conversation. Potential misunderstandings might arise if Amelia is actually interested in the course but did not explicitly express it in this part of the conversation, or if she is unsure about the nature of the call. The response can indicate curiosity or a willingness to engage rather than indifference or lack of interest, potentially aligning more closely with a classification of 'voice_interested' if further context existed.""}","{'is_sound': True, 'reason': ""The user has not expressed any clear intent or sentiment regarding the course or university, making it appropriate to classify this as 'voice_unknown' given the lack of meaningful dialogue that fits other categories.""}"
+24,"User: Hello?
+User: Hello? 
+Agent: Hi there! This is James from 
+User: Hello?
+Agent: Kaplan. Do you have a 
+Agent: minute to chat?
+User: Who?
+Agent: I am James from Kaplan Singapore.
+User: Oh, 
+Agent:  You had previously enquired about studying 
+User: yes.
+Agent: Great! Are 
+User: Oh, no. Uh, can I call you back One sec? Hold on. Hold on. I'm receiving another call for work. Uh, I need to pick that up first.
+User: Hold on. 
+Agent: you 
+User: I'll call you back.
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_wants_call_back,,2025-02-17T18:00:00,False,"[""Adversarial prompting flagged issue: The user's intent to call back is not entirely clear. While they say 'I'll call you back', the context suggests they need to answer another work call, which might imply they are not currently interested in continuing the conversation. There is ambiguity in whether their willingness to call back translates to genuine interest in the course or university, or just a need to attend to work obligations. They might simply be trying to postpone the conversation without a clear commitment.""]","{'consistent': True, 'summary': 'The user engages initially but indicates they need to take another call and requests to call back later.'}","{'is_wrong': True, 'reasoning': ""The user's intent to call back is not entirely clear. While they say 'I'll call you back', the context suggests they need to answer another work call, which might imply they are not currently interested in continuing the conversation. There is ambiguity in whether their willingness to call back translates to genuine interest in the course or university, or just a need to attend to work obligations. They might simply be trying to postpone the conversation without a clear commitment.""}","{'is_sound': True, 'reason': ""The user explicitly states their intention to call back after indicating they need to take another work call. This aligns with the classification of 'voice_wants_call_back'.""}"
+25,"User: Hello?
+Agent: Hi Lim Boon, this is James from Kaplan. Do you have a minute to chat?
+User: Kathleen yes? Yes. Tell me.
+Agent: Actually, it is James from Kaplan! I wanted to check if you are still interested in pursuing the Bachelor in Accounting degree at Global University?
+User: I'm not. I am looking for my girlfriend, uh,
+Agent: No worries, Lim Boon. If you are not interested in the program anymore, that is perfectly fine. If you ever change your mind or have any questions in the future, feel free to reach out. Have a great day!
+",2025-02-17T10:12:10,Asia/Singapore,voice_unknown,,voice_not_interested,,,False,"[""Adversarial prompting flagged issue: The user's response 'I'm not' could be interpreted in a broader context. While it explicitly states disinterest in the program, the initial confusion with the name 'Kathleen' suggests a mix-up that could imply they are engaged in an unrelated context or that they were not fully attentive to the conversation. This could leave room for interpretation that the user’s disinterest is situational rather than absolute, potentially indicating they might reconsider under different circumstances. Furthermore, the agent's remarks about the option to reach out in the future could indicate a lack of finality in the user's stance. Thus, an interpretation of 'voice_unknown' could also be valid.""]","{'consistent': True, 'summary': 'The user indicates they are not interested in the Bachelor in Accounting degree at Global University, as they mention they are looking for someone else.'}","{'is_wrong': True, 'reasoning': ""The user's response 'I'm not' could be interpreted in a broader context. While it explicitly states disinterest in the program, the initial confusion with the name 'Kathleen' suggests a mix-up that could imply they are engaged in an unrelated context or that they were not fully attentive to the conversation. This could leave room for interpretation that the user’s disinterest is situational rather than absolute, potentially indicating they might reconsider under different circumstances. Furthermore, the agent's remarks about the option to reach out in the future could indicate a lack of finality in the user's stance. Thus, an interpretation of 'voice_unknown' could also be valid.""}","{'is_sound': True, 'reason': ""The user explicitly states they are not interested in pursuing the course, which aligns with the classification of 'voice_not_interested'.""}"
+26,"Agent: Hello, is this Patricia?
+User: (inaudible speech)
+Agent: I'm Sofía, an advisor at Global University. I'm following up on your interest in the Bachelor's degree in Fine Arts in the 
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_unknown,,,False,"[""Consistency check failed: The transcript begins with the agent introducing themselves and stating they are following up on a prior interest in a Bachelor's degree. However, the user's response is inaudible, preventing a clear understanding of their intent."", ""Adversarial prompting flagged issue: The user's inaudible speech raises ambiguity about their intent. It might suggest they are trying to express interest, lack interest, or even confusion. Because the agent immediately follows up with a specific inquiry about a course, there may also be an implication that the user had some engagement with the university prior. The classification as 'voice_unknown' could overlook these nuances, indicating that it may be more appropriate to classify as 'voice_interested' since the conversation is initiated in the context of following up on their interest.""]","{'consistent': False, 'summary': ""The transcript begins with the agent introducing themselves and stating they are following up on a prior interest in a Bachelor's degree. However, the user's response is inaudible, preventing a clear understanding of their intent.""}","{'is_wrong': True, 'reasoning': ""The user's inaudible speech raises ambiguity about their intent. It might suggest they are trying to express interest, lack interest, or even confusion. Because the agent immediately follows up with a specific inquiry about a course, there may also be an implication that the user had some engagement with the university prior. The classification as 'voice_unknown' could overlook these nuances, indicating that it may be more appropriate to classify as 'voice_interested' since the conversation is initiated in the context of following up on their interest.""}","{'is_sound': True, 'reason': ""The user's response is inaudible, making it difficult to determine their intent. Thus, classifying the interaction as 'voice_unknown' is reasonable given the lack of clear communication.""}"
+27,"User: Hello?
+Agent: Hi Annie! This is James from Kaplan. Do you have a minute to chat?
+User: Thank you
+Agent: You're 
+User: Hello?
+Agent: Hi Annie! This 
+User: Hello?
+Agent: Hi 
+User: Yeah.
+Agent: Annie! It's James from Kaplan. Do you have a minute to chat?
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_immediate_hangup,,,False,"[""Consistency check failed: The user engages in the conversation but seems confused or interrupted, answering 'Hello?' multiple times without an immediate hang-up."", ""Adversarial prompting flagged issue: The classification of 'voice_immediate_hangup' may be incorrect because the user does not actually hang up but rather engages in an exchange of greetings and responses with the agent. Although the user repeats 'Hello?' multiple times, this may indicate confusion or a poor connection rather than a desire to end the call. Therefore, an alternative classification such as 'voice_unknown' might be more appropriate, as the user's intent is not clearly defined and does not explicitly show disinterest or hanging up."", ""Meta-model flagged issue: The user did not hang up immediately; instead, there was a back-and-forth interaction and they were still on the line asking questions. The classification of 'voice_immediate_hangup' does not accurately reflect the user's engagement.""]","{'consistent': False, 'summary': ""The user engages in the conversation but seems confused or interrupted, answering 'Hello?' multiple times without an immediate hang-up.""}","{'is_wrong': True, 'reasoning': ""The classification of 'voice_immediate_hangup' may be incorrect because the user does not actually hang up but rather engages in an exchange of greetings and responses with the agent. Although the user repeats 'Hello?' multiple times, this may indicate confusion or a poor connection rather than a desire to end the call. Therefore, an alternative classification such as 'voice_unknown' might be more appropriate, as the user's intent is not clearly defined and does not explicitly show disinterest or hanging up.""}","{'is_sound': False, 'reason': ""The user did not hang up immediately; instead, there was a back-and-forth interaction and they were still on the line asking questions. The classification of 'voice_immediate_hangup' does not accurately reflect the user's engagement.""}"
+28,"User: Hello?
+Agent: Hi there! This is James from Kaplan. Do you have a quick minute to chat?
+User: (inaudible speech)
+Agent: No 
+User: Only 
+Agent: worries if 
+User: one's currently working.
+Agent: Got it! Are you still interested in pursuing 
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_unknown,,,False,"['Consistency check failed: The user engages briefly but seems to express uncertainty or a lack of clarity about their situation. However, their response is not definitive enough to categorize their interest or lack thereof.']","{'consistent': False, 'summary': 'The user engages briefly but seems to express uncertainty or a lack of clarity about their situation. However, their response is not definitive enough to categorize their interest or lack thereof.'}","{'is_wrong': False, 'reasoning': ''}","{'is_sound': True, 'reason': ""The transcript contains inaudible speech and fragmented responses that do not clearly indicate the user's intent regarding interest in the course or university, justifying the classification as voice_unknown.""}"
+29,"User: Hi. Henry speaking.
+Agent: Hi Henry! This is James from Kaplan.
+User: Hi.
+Agent:  Do you have a quick minute to chat?
+Agent: Hi 
+User: Alright.
+Agent: Grace! I just wanted to check if you're still interested in pursuing a degree with Aston University through Kaplan?
+Agent: Just to let you know, I’m here to answer any questions you might have or help you schedule a consultation with one of our advisors. Do you have any questions about the program 
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_unknown,,,False,"[""Consistency check failed: Henry responds positively to the agent's greeting and shows willingness to engage in conversation, indicating potential interest in discussing the program and scheduling a consultation. However, he doesn't explicitly state his interest or lack thereof."", ""Adversarial prompting flagged issue: The classification of 'voice_unknown' may be incorrect because the user, Henry, is engaged in the conversation and has not expressed a lack of interest. The interaction suggests he is open to discussing the program, as evidenced by his 'Alright' response, which indicates a willingness to communicate. The phrase 'do you have any questions about the program' also leaves room for Henry to express any interest or curiosity, thus this could fall under 'voice_interested' if he shows any inclination to engage further. The label 'voice_unknown' overlooks these nuances in the conversation.""]","{'consistent': False, 'summary': ""Henry responds positively to the agent's greeting and shows willingness to engage in conversation, indicating potential interest in discussing the program and scheduling a consultation. However, he doesn't explicitly state his interest or lack thereof.""}","{'is_wrong': True, 'reasoning': ""The classification of 'voice_unknown' may be incorrect because the user, Henry, is engaged in the conversation and has not expressed a lack of interest. The interaction suggests he is open to discussing the program, as evidenced by his 'Alright' response, which indicates a willingness to communicate. The phrase 'do you have any questions about the program' also leaves room for Henry to express any interest or curiosity, thus this could fall under 'voice_interested' if he shows any inclination to engage further. The label 'voice_unknown' overlooks these nuances in the conversation.""}","{'is_sound': True, 'reason': ""The user did not explicitly state their interest or lack of interest in the course or university. The user only greeted the agent and did not provide any clear intent, making 'voice_unknown' a reasonable classification.""}"
+30,"User: It's
+Agent: Hi Siak Peng! This is James from Brighton University. Do you have a quick minute to chat?
+User: Hello?
+Agent: Hi Siak Peng! This is James from Brighton University. I’m following up on your interest in studying with us. Do you have a moment to chat?
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_immediate_hangup,,,False,"[""Consistency check failed: The user responds with 'Hello?' indicating they are engaged in the conversation and not hanging up abruptly."", ""Adversarial prompting flagged issue: The classification of 'voice_immediate_hangup' seems incorrect as the user did not hang up immediately; instead, they responded with 'Hello?', indicating they were present and potentially willing to engage in the conversation. The notion of an 'immediate hangup' implies an abrupt end without any interaction, whereas in this case, the user engaged with the agent. This could suggest a level of interest or at least an openness to communication that should be classified differently."", ""Meta-model flagged issue: The user did not hang up immediately. They responded with 'Hello?' indicating they are still engaged in the conversation, which contradicts the classification of 'voice_immediate_hangup'.""]","{'consistent': False, 'summary': ""The user responds with 'Hello?' indicating they are engaged in the conversation and not hanging up abruptly.""}","{'is_wrong': True, 'reasoning': ""The classification of 'voice_immediate_hangup' seems incorrect as the user did not hang up immediately; instead, they responded with 'Hello?', indicating they were present and potentially willing to engage in the conversation. The notion of an 'immediate hangup' implies an abrupt end without any interaction, whereas in this case, the user engaged with the agent. This could suggest a level of interest or at least an openness to communication that should be classified differently.""}","{'is_sound': False, 'reason': ""The user did not hang up immediately. They responded with 'Hello?' indicating they are still engaged in the conversation, which contradicts the classification of 'voice_immediate_hangup'.""}"
+31,"User: Hello?
+Agent: Hi Halimah! This is Jessica from Kaplan. Do you have a quick minute to chat?
+User: Yes.
+Agent: Great! I 
+User: Hello?
+Agent: wanted to check if you are still interested in pursuing the Bachelor of Arts in Business and Finance degree 
+User: Oh, sorry. I I'm currently doing my degree under Kaplan already. I've actually submitted my application a long ago. For a different degree course.
+Agent: Oh, I see! Thanks for letting me know. It sounds like you are already 
+User: Yes. Okay. Thanks.
+User: Sorry?
+Agent: on your way with Kaplan. If you have any questions or need assistance, feel free to reach out. Have a great day, Haifa!
+",2025-02-17T10:12:10,Asia/Singapore,voice_no_action,,voice_no_action,,,True,[],"{'consistent': True, 'summary': 'The user confirms they are already enrolled in a different degree program at Kaplan and does not require further action from the agent.'}","{'is_wrong': False, 'reasoning': ""The classification of 'voice_no_action' seems correct as the user states they are already enrolled and have submitted an application. However, there is potential ambiguity in the phrasing that could lead to a misunderstanding of their commitment to the conversation. The user acknowledges being involved with Kaplan but does not explicitly express satisfaction or a desire for further engagement. Thus, the classification may be accurate, but there is a slim margin for misinterpretation regarding the user's ongoing interest or willingness to discuss further opportunities.""}","{'is_sound': True, 'reason': 'The user explicitly stated that they are already enrolled and have submitted their application, indicating that no further action is required from the agent.'}"
+32,"User: Hello?
+Agent: Hi there! This is James  Do you have a quick 
+User: Hello?
+Agent: from Kaplan.minute to chat?
+Agent: Hi! This is James from Kaplan. Do you have a moment to chat?
+User: Hi. Uh, yes?
+Agent: Great! I wanted to check if you are still interested in pursuing the Business Diploma at Kaplan?
+User: Yes. Yes. I am.
+Agent: That is wonderful to hear! Do you have any questions about the program or anything else I can help with?
+User: I know. Uh, I think I both received really. So I will just look at it and get back to you.
+Agent: No problem at all. Are you still open to continuing your application? If so, I can help schedule a call with a Kaplan advisor who can assist you with it.
+User: Not yet.
+User: Let me consider first. Then if anything,
+Agent: Of course, take  If you have any  Is there 
+User: Hello?
+Agent: your time to consider.questions or need assistance in the future, feel free to reach out.a good time for me to check back with you?
+User: No. It's okay. I'll reach out to you.
+Agent: Alright, that sounds good. Thank you for your time, and feel free to reach out whenever you are ready. Have a great day!
+",2025-02-17T10:12:10,Asia/Singapore,voice_no_action,,voice_interested,,,False,"['Consistency check failed: The user initially expresses interest in the Business Diploma at Kaplan but later indicates they are not ready to proceed with the application and will reach out when they are ready. They do not confirm immediate interest in taking further action.', ""Adversarial prompting flagged issue: While the user initially expresses interest by stating 'Yes. Yes. I am.' when asked about pursuing the Business Diploma, their subsequent comments indicate a hesitance and uncertainty about proceeding. Phrases like 'Let me consider first' and 'I'll reach out to you' suggest that the user may not be fully committed at this time and is hesitant to engage actively with the application process. Thus, the classification of 'voice_interested' may overlook the user's reluctance and indecisiveness, making 'voice_no_action' more appropriate as they are not ready to continue the application or take next steps immediately."", ""Meta-model flagged issue: While the user initially expresses interest in the program, they later indicate they need to consider it and suggest they will reach out instead of continuing with the application. This indicates a lack of immediate intent to pursue the course, which does not fully justify the 'voice_interested' classification.""]","{'consistent': False, 'summary': 'The user initially expresses interest in the Business Diploma at Kaplan but later indicates they are not ready to proceed with the application and will reach out when they are ready. They do not confirm immediate interest in taking further action.'}","{'is_wrong': True, 'reasoning': ""While the user initially expresses interest by stating 'Yes. Yes. I am.' when asked about pursuing the Business Diploma, their subsequent comments indicate a hesitance and uncertainty about proceeding. Phrases like 'Let me consider first' and 'I'll reach out to you' suggest that the user may not be fully committed at this time and is hesitant to engage actively with the application process. Thus, the classification of 'voice_interested' may overlook the user's reluctance and indecisiveness, making 'voice_no_action' more appropriate as they are not ready to continue the application or take next steps immediately.""}","{'is_sound': False, 'reason': ""While the user initially expresses interest in the program, they later indicate they need to consider it and suggest they will reach out instead of continuing with the application. This indicates a lack of immediate intent to pursue the course, which does not fully justify the 'voice_interested' classification.""}"
+33,"User: Hi.
+Agent: Hi Lionel! This is Jessica from Global University. Do you have a minute to chat?
+User: Yeah. Yeah. I, yeah, can.
+Agent: Great! I wanted to check if you are still interested in pursuing the Bachelor in Engineering degree at Global University?
+User: Yeah. Electrical engineering, actually. Yeah.
+Agent: Got it! So you are interested in the electrical engineering area. I am here to answer any questions you might have or help you schedule a consultation with one of our advisors. Do you have any questions about the program or anything else?
+User: Uh, for them, The intake of August, when can I start applying?
+Agent: The next intake after August would be in September, as we have three intakes a year—January, May, and September. Your advisor can guide you on when to start applying and the steps involved. Would you like me to set up a call with them to discuss this?
+User: Uh, I think I'm in contact with Joanne. Serge be fine.
+Agent: Alright, I will make a note for Joanne to follow up with you about the September intake. Is there anything else you would like me to assist you with?
+User: Uh, for now, no.
+User: Thank you.
+Agent: You are very welcome, Lionel! Have a great day, and Joanne will 
+User: Thank 
+Agent: be in touch 
+User: you. Thank you.
+Agent: You are very welcome, Lionel! Have a great day ahead.
+",2025-02-17T10:12:10,Asia/Singapore,voice_no_action,,voice_interested,,,True,[],"{'consistent': True, 'summary': 'The user expresses interest in pursuing a Bachelor in Electrical Engineering at Global University, inquires about the application process for the upcoming intake, and confirms they are already in contact with an advisor.'}","{'is_wrong': False, 'reasoning': ""The classification of 'voice_interested' is appropriate as the user explicitly expresses their interest in the Bachelor in Engineering degree, specifically Electrical Engineering. The user maintains engagement throughout the conversation, asking questions about intake and mentioning prior contact with an advisor. Although the user's responses include 'for now, no' and thanks, these do not indicate disinterest; instead, they suggest that the user feels satisfied with the information provided. The essence of the conversation supports the 'voice_interested' classification without ambiguity.""}","{'is_sound': True, 'reason': 'The user explicitly expressed interest in electrical engineering and is inquiring about the application process, indicating a desire to engage further with the university.'}"
+34,"User: Hello?
+Agent: Hi 
+User: Hello? 
+Agent: Sharon! This is Jessica from Kaplan. Do you have a minute to chat?
+User: Hi. Oh, uh, yes. Can
+Agent: Great! I just wanted 
+User: Hello? 
+Agent: to check if you are still interested 
+User: Okay.
+Agent: Are you still interested in pursuing the Psychology degree with Northern University?
+User: Oh, uh, no.
+Agent: Oh, I 
+User: Because I'm actually looking for, uh, like, media communication
+User: course.
+Agent: Northern University does offer a Bachelor's degree in Mass Communication. Would you like me to help you schedule a call with an advisor to discuss this programme further?
+User: Okay. Thank you. But, actually, maybe no need because I think I'm in contact with one of your program advisers. Her name is Asha.
+Agent: Ah, I see! That is great that you are already in touch 
+User: Yeah.
+Agent: with Asha. She will be the best person to guide you further. If you need anything else or have more questions, just let me know, okay?
+User: Okay. Yeah.
+User: Ken, I'll also reach out to you on Email it? Yes.
+Agent: Yes, absolutely! Asha 
+User: Yeah. 
+Agent: or someone from the 
+User: Okay.
+Agent: Alright, Sharon. Take care and have a great day! Bye!
+User: Thank you. You too. Bye.
+Agent: Sharon said goodbye, so I ended the call politely.",2025-02-17T10:12:10,Asia/Singapore,voice_no_action,,voice_no_action,,,False,"[""Adversarial prompting flagged issue: The classification of 'voice_no_action' may not fully encompass the nuances present in the conversation. While the user mentions being in contact with an advisor (Asha), their initial response to the interest question was a clear 'no' regarding the Psychology degree. However, they also express a different interest in media communication, which the agent acknowledges by suggesting a connection. The user's later statement about no need for further assistance could imply ambiguity about their current status with the university; they may still be seeking information or validation about the media communication program, which isn't completely aligned with 'voice_no_action.' Thereby, there is an overlooked meaning regarding their inquiry that could potentially lead to different action or follow-up.""]","{'consistent': True, 'summary': 'The user confirms they are not interested in the Psychology degree but mentions they are already in contact with an advisor named Asha regarding a media communication course, indicating no further action is needed.'}","{'is_wrong': True, 'reasoning': ""The classification of 'voice_no_action' may not fully encompass the nuances present in the conversation. While the user mentions being in contact with an advisor (Asha), their initial response to the interest question was a clear 'no' regarding the Psychology degree. However, they also express a different interest in media communication, which the agent acknowledges by suggesting a connection. The user's later statement about no need for further assistance could imply ambiguity about their current status with the university; they may still be seeking information or validation about the media communication program, which isn't completely aligned with 'voice_no_action.' Thereby, there is an overlooked meaning regarding their inquiry that could potentially lead to different action or follow-up.""}","{'is_sound': True, 'reason': 'The user indicated they are already in contact with one of the program advisers, which confirms that no further action is required from the agent.'}"
+35,"User: Hello?
+Agent: Hi there! This is James from Kaplan. Do you have a quick minute to chat?
+User: Yes.
+User: Yeah. 
+Agent: Great! I wanted 
+User: Hi. Hello?
+User: Yes?
+Agent: Hi again! I just wanted to check if you are still interested in pursuing the Diploma in Business Management with Logistics at Kaplan?
+User: Oh, yeah. Actually, uh, I've already, uh, talked with one of your consultant. His name is Nick Keith. I'm not mistaken.
+Agent: Got it! Since you have already spoken with Nick Keith, is there anything else you would like to ask or clarify? I can also make a note for him to follow up with you if needed.
+User: Oh, actually, he really follow-up with me. I just told him that I won't uh, work. I'll start my class on August, sir.
+Agent: Thanks for letting me 
+User: Alright.
+Agent: know! It sounds like you have everything sorted out for now. If you need any further assistance or have questions before August, feel free to reach out. Have a great day ahead!
+User: Okay.
+User: Alright. Thank you.
+Agent: You are welcome! Take care and have a great day ahead!
+",2025-02-17T10:12:10,Asia/Singapore,voice_no_action,,voice_no_action,,,False,"[""Adversarial prompting flagged issue: The classification as 'voice_no_action' assumes that the user has fully resolved their needs regarding the course by stating they will start in August and have already spoken with an advisor. However, the user's comments are somewhat ambiguous. They mention that they told the consultant they wouldn’t 'work', which could imply that their situation regarding attending the class is uncertain or dependent on external factors such as employment. Additionally, the user does not explicitly state they are completely satisfied or that no further action is needed, which leaves room for interpretation that they may still have questions or concerns that were not addressed in this interaction. Therefore, because this ambiguity exists, the classification might overlook the potential for further interest or need for assistance.""]","{'consistent': True, 'summary': 'The user confirms that they have already spoken with a consultant about the Diploma in Business Management with Logistics and indicates that they will start classes in August. They don’t need further assistance at this time.'}","{'is_wrong': True, 'reasoning': ""The classification as 'voice_no_action' assumes that the user has fully resolved their needs regarding the course by stating they will start in August and have already spoken with an advisor. However, the user's comments are somewhat ambiguous. They mention that they told the consultant they wouldn’t 'work', which could imply that their situation regarding attending the class is uncertain or dependent on external factors such as employment. Additionally, the user does not explicitly state they are completely satisfied or that no further action is needed, which leaves room for interpretation that they may still have questions or concerns that were not addressed in this interaction. Therefore, because this ambiguity exists, the classification might overlook the potential for further interest or need for assistance.""}","{'is_sound': True, 'reason': 'The user explicitly stated they have already talked with a consultant and confirmed starting their classes in August, indicating no further action is required.'}"
+36,"Agent: Hello,
+User: Okay?
+Agent: I'm speaking with Damian?
+User: Yes?
+Agent: Hello,
+User: Who?
+Agent: I'm 
+User: Damian
+Agent: Sofia,
+User: Colt, here to serve you. Tell me.
+Agent: Nice to meet you, Damian! I'm Sofia, an advisor at 
+User: Tell me.
+Agent: the University 
+User: Yes.
+User: Miss Sofia, please, I can't hear you well.
+Agent: Sure. I'm calling to follow up on your interest in the online Bachelor's Degree in Sports Science.
+User: I'm already enrolled here in the state of Virginia. Very kind.
+Agent: Understood, Damian! Thank you very much for letting me know. If you ever need anything else, don't hesitate to contact us. I wish you much success in your studies. Have a great day!
+User: Thank you, very kind. Thank you.
+User: Thank you.
+",2025-02-17T10:12:10,Asia/Singapore,voice_not_interested,,voice_no_action,,,True,[],"{'consistent': True, 'summary': 'The user, Damian, confirms that he is already enrolled in the university and expresses gratitude towards the agent, indicating that no further action is needed.'}","{'is_wrong': False, 'reasoning': ""The classification 'voice_no_action' fits well, as the user explicitly states they are already enrolled in a program. However, there's a slight ambiguity in the user saying 'very kind' and 'please, I can't hear you well,' which could suggest a need for further communication or clarification about their enrollment status. Despite these nuances, the clear indication of being 'already enrolled' establishes that no further action is necessary, supporting the original classification.""}","{'is_sound': True, 'reason': 'The user explicitly states that they are already enrolled in the program, indicating no further action is required.'}"
+37,"User: You know how bad that one goes?
+Agent: I am not sure I understand what you mean. Could you clarify?
+User: 3. Well, so is this I Hello?
+Agent: Hi John, this is Jessica from Kaplan. Do you have a minute to chat?
+User: Yeah. Uh, yes. I have.
+Agent: Great! I wanted to check if you are still interested in pursuing a degree programme with Southwest University?
+User: Actually, I've been I've been enrolling into the into the course.
+Agent: That is wonderful to hear! Since you are already enrolled, 
+User: Yeah. 
+Agent: do you have any questions 
+User: Uh-huh.
+User: K. 
+Agent: Sure! What questions do you have? I will do my best to help.
+User: I Test No questions, usually. I'm not sure why if I come there this question you can So I'm not sure why this call why this call about that.
+Agent: Thanks for letting me know! This call was just to follow up and check if you needed any assistance or had any questions about your enrolment. Since you are already enrolled and do not have any questions, I will not take up more of your time.If anything comes up later, feel free to reach out. Have a great day!
+User: Alright. Thank you.
+User: Hi. It's going to take up. Uh,
+",2025-02-17T10:12:10,Asia/Singapore,voice_not_interested,,voice_no_action,,,True,[],"{'consistent': True, 'summary': 'The user confirms they are already enrolled in a course and does not have any questions, indicating no further action is needed.'}","{'is_wrong': False, 'reasoning': ""The classification 'voice_no_action' appears to be appropriate as the user explicitly mentions that they have been enrolling into the course and do not have any questions. However, there is some ambiguity in the user's responses, particularly when they say, 'I'm not sure why this call,' which could imply uncertainty or confusion about the reason for the call rather than a lack of action. Their replies are somewhat vague, and it's possible that they may not fully understand their current status or the process, but overall, their statements confirm their enrollment and indicate there is no further action needed.""}","{'is_sound': True, 'reason': ""The user indicates they are already enrolled in the course and does not express any need for further action or assistance, which aligns with the classification of 'voice_no_action'.""}"
+38,"User: Hello?
+Agent: Hi Lilian! This is James from Kaplan. Do you have a quick minute to chat?
+User: For what?
+Agent: I am following up on your interest in studying the Masters in Applied Mathematics in
+User: Uh, not 
+Agent: University College 
+User: yet ready. Thank you.
+Agent: No problem at all! When would be a better time for me 
+User: bye. Yeah. They're already Have it ready. Thank you.
+Agent: to call you back?
+",2025-02-17T10:12:10,Asia/Singapore,voice_immediate_hangup,,voice_not_interested,,,False,"[""Adversarial prompting flagged issue: The assigned classification of 'voice_not_interested' may be incorrect due to ambiguity in the user's response. The user said 'not yet ready,' which suggests a possibility that they are not entirely disinterested but may need more time before engaging. Additionally, their remark 'Thank you' could indicate a polite acknowledgment rather than a definitive dismissal. The use of 'they're already' could imply some level of ongoing engagement which is not clearly captured by the 'not interested' label.""]","{'consistent': True, 'summary': 'The user expresses that they are not currently interested in the course or university and does not seem ready to continue the conversation.'}","{'is_wrong': True, 'reasoning': ""The assigned classification of 'voice_not_interested' may be incorrect due to ambiguity in the user's response. The user said 'not yet ready,' which suggests a possibility that they are not entirely disinterested but may need more time before engaging. Additionally, their remark 'Thank you' could indicate a polite acknowledgment rather than a definitive dismissal. The use of 'they're already' could imply some level of ongoing engagement which is not clearly captured by the 'not interested' label.""}","{'is_sound': True, 'reason': ""The user explicitly states they are not ready to engage in a discussion about the course when they say 'not yet ready'. This indicates a lack of interest in continuing the conversation about the Masters in Applied Mathematics.""}"
+39,"User: Hello?
+Agent: Hi Anthony! This is Jessica from Kaplan. Do you have a quick minute to chat?
+User: Uh-huh.
+User: Yeah.
+Agent: Great! I wanted to check if you are still interested in 
+Agent: Awesome! Are there any questions you have about the programme, or anything you are unsure about? I can help answer or set up a consultation with one of our advisors.
+User: Oh, okay. I actually, uh, they just load up CC.
+Agent: Ah, are you asking about credit card payment options? If so, yes, we do offer 0% installment payment plans through credit cards. Does that help? Or do you have more questions?
+User: Hello?
+Agent: Yes, I  Just 
+User: I I 
+Agent: am here!checking, did you have 
+User: did ask about the recall, the, uh, payment of the school fees.
+Agent: Ah, got  For school 
+User: I 
+Agent: it!fees, you 
+User: didn't ask about it.
+Agent: Oh, my bad! No worries. Do you have any other questions about the programme or anything else?
+User: No. I actually look at CCR.
+Agent: Ah, I see. Are you referring to credit transfer or something else? Could you clarify a bit?
+User: I think you don't care what I mean. I mean, I was looking just looking, and uh, seeing the brochure on this one.
+Agent: Got it, you were just browsing the brochure. No problem at all! Are you still open to continuing your application for the  If so, I can help set up a call with one of our 
+User: Yeah.
+Agent: programme?advisors to guide you through the next steps.
+User: I'm still considering that.
+Agent: That is perfectly fine! Would you like me to set up a call with an advisor so they can help answer any questions or concerns while you are considering?
+User: I think currently in offers.
+Agent: Ah, are you asking about any current offers or financial assistance? Yes, we do have education grants of up to $4,000 to help with course fees. There are also flexible payment options like education loans and 0% installment plans.Would you like me to arrange a call with an advisor to go over this in more detail?
+User: Uh, I think I already know. Thank you.
+Agent: No worries! Since you are still considering, would you like me to schedule a call with an advisor just in case you have more questions later?
+User: Uh, I think no for now. Thank you.
+Agent: Alright, no problem at all! If you need help later, just reach out. Have a great day, Anthony! Take care!
+User: Thank you.
+Agent: No 
+User: Alright.
+Agent: problem, take care and have a great day!
+",2025-02-17T10:12:10,Asia/Singapore,voice_not_interested,,voice_unknown,,,False,"['Consistency check failed: The user is still considering enrolling in the program but does not express a direct interest or request further assistance at this moment, indicating they might already have the information they need. The conversation suggests the user is in a deliberative stage regarding their options.', ""Adversarial prompting flagged issue: The classification of 'voice_unknown' may not adequately capture the user's clear stance regarding their interest in the program. While the user expresses they are still considering the program, they also indicate that they do not want to schedule a call with an advisor at this time and seem to have an understanding of their options. This suggests ambivalence rather than a lack of interest or explicit disinterest. The user states 'I think currently in offers' and 'I think I already know,' which could imply that they're aware of their choices but are not actively seeking more information at the moment. Thus, the situation may not fit neatly into 'voice_unknown' but rather reflects a uncertain engagement level, potentially leading to a reinterpretation as 'voice_no_action' based on their ongoing consideration.""]","{'consistent': False, 'summary': 'The user is still considering enrolling in the program but does not express a direct interest or request further assistance at this moment, indicating they might already have the information they need. The conversation suggests the user is in a deliberative stage regarding their options.'}","{'is_wrong': True, 'reasoning': ""The classification of 'voice_unknown' may not adequately capture the user's clear stance regarding their interest in the program. While the user expresses they are still considering the program, they also indicate that they do not want to schedule a call with an advisor at this time and seem to have an understanding of their options. This suggests ambivalence rather than a lack of interest or explicit disinterest. The user states 'I think currently in offers' and 'I think I already know,' which could imply that they're aware of their choices but are not actively seeking more information at the moment. Thus, the situation may not fit neatly into 'voice_unknown' but rather reflects a uncertain engagement level, potentially leading to a reinterpretation as 'voice_no_action' based on their ongoing consideration.""}","{'is_sound': True, 'reason': ""The conversation indicates that the user was browsing and considering options but does not explicitly express interest or disinterest in proceeding with anything. The user's comments are somewhat vague and do not clearly fit into any of the other provided classification labels, making 'voice_unknown' a reasonable classification.""}"
+40,"User: Hello?
+Agent: Hi Anthony! This is Jessica from Kaplan. Do you have a quick minute to chat?
+User: Hello?
+User: Hello?
+Agent: Hi Anthony! This is Jessica from Kaplan. Can you hear me? Do you have a quick minute to chat?
+User: Yes.
+User: Yes. I do.
+Agent: Great! I wanted to check if you are still interested in pursuing the Social Work and Counselling degree at Bath University?
+User: Yes. Yes.
+Agent: That is wonderful to hear! Do you have any questions about the programme, or anything else on your mind? I am here to help.
+User: Um, at the moment, I don't. It's more of when is um, the deadline for the applications?
+Agent: The specific intake dates and deadlines can vary by programme. I can set up a call with your advisor who can provide you with the exact details. Would you like me to arrange that for you?
+User: I think no need. It's okay.
+Agent: Alright, no problem! Are you still open to continuing your application for the programme?
+User: Yes.
+Agent: That is great! I can help you schedule a call with one of our advisors to guide you through the next steps. Would you like me to suggest some available times?
+User: I think it's alright. I think I can manage.
+Agent: Got it, Anthony. If you need any help or have questions later, just let us know. Is there anything else you would like to ask before we wrap up?
+User: No. I think it's okay for now.
+Agent: Alright, Anthony. Thanks for your time! If you have any questions later, feel free to reach out. Have a great day ahead!
+User: Thank you.
+Agent: You are welcome! Take care and have a good day!
+",2025-02-17T10:12:10,Asia/Singapore,voice_interested,,voice_interested,,,False,"['Consistency check failed: The user initially expresses interest in the Social Work and Counselling degree but ultimately declines further assistance, stating they can manage on their own. While they confirm interest in the programme, their lack of inclination to continue engagement with the advisor or to set up a call suggests a more ambiguous stance rather than outright excitement or active pursuit.', ""Adversarial prompting flagged issue: While the user initially expressed interest by confirming their pursuit of the Social Work and Counselling degree, their subsequent responses indicate a lack of engagement. Specifically, the user declined further assistance when offered a call with the advisor, stating 'no need' and 'I think I can manage.' This may suggest a shifted intent or indecision. Their final response of 'No. I think it's okay for now.' could imply a temporary disengagement rather than a clear continuous interest, raising grounds for reconsidering the classification to 'voice_no_action' or even 'voice_unknown'.""]","{'consistent': False, 'summary': 'The user initially expresses interest in the Social Work and Counselling degree but ultimately declines further assistance, stating they can manage on their own. While they confirm interest in the programme, their lack of inclination to continue engagement with the advisor or to set up a call suggests a more ambiguous stance rather than outright excitement or active pursuit.'}","{'is_wrong': True, 'reasoning': ""While the user initially expressed interest by confirming their pursuit of the Social Work and Counselling degree, their subsequent responses indicate a lack of engagement. Specifically, the user declined further assistance when offered a call with the advisor, stating 'no need' and 'I think I can manage.' This may suggest a shifted intent or indecision. Their final response of 'No. I think it's okay for now.' could imply a temporary disengagement rather than a clear continuous interest, raising grounds for reconsidering the classification to 'voice_no_action' or even 'voice_unknown'.""}","{'is_sound': True, 'reason': 'The user explicitly expressed interest by confirming they are still interested in pursuing the degree and answered positively when asked about continuing the application.'}"
+41,"User: Hello?
+Agent: Hi Xin Hui! This is James from Kaplan Singapore. Do you have 
+User: 5 o. Sorry?
+Agent: No worries! I was just saying I’m James from Kaplan Singapore. Do you have a quick minute to chat?
+User: Oh, yes.
+Agent: Great! I wanted to check if you're still interested in pursuing the Bachelor of Business 
+User: Sure.
+Agent: in Accounting degree at Manchester University?
+User: Yes. I'm still interested.
+Agent: That's wonderful to hear! I'm here to answer any questions you might have or help schedule a consultation with one of our student advisors. Do you have any questions about the program or anything else?
+User: Yeah. I was thinking about taking work study. Is there such a thing in, um, this program?
+Agent: We don’t have a specific work-study program, but Manchester University offers flexible study options, like a mix of face-to-face and online lessons. This makes it easier to balance work and studies.If you'd like, I can set up a call with your advisor to discuss this in more detail. Would that help? Or do you have other questions?
+User: Uh, So far, no. But, um, the intake is January April. Right?
+Agent: Close! The intakes are in January, May, and September. Does January work for you, or were you thinking of a later intake?
+User: Uh, I was thinking of a later intake because I want to, uh, secure a job.
+Agent: That makes sense! May or September could be good options for you then. Would you like me to set up a call with your advisor to discuss your plans and timeline further?
+User: Yeah. Sure.
+Agent: Perfect! We have a few slots available next Monday, December 2—9:00 AM, 11:30 AM, or 2:30 PM. Which one works best for you?
+User: December sorry. December 9, when again?
+Agent: Ah, December 9 is the Monday after next. I don’t have the exact slots for that day yet, but I can check with the advisor. Would you like me to suggest a time for that day, or do you have a specific time in mind?
+User: Is it better if she, uh, if it's a help, uh, like, just ask her to text me on WhatsApp.
+Agent: Got it! I’ll let the advisor know to reach out to you via WhatsApp instead. They’ll follow up to discuss your plans and timeline.Is there anything else you’d like to ask or clarify?
+User: No. It's okay.
+Agent: Alright, Xin Hui! The advisor will reach out to you on WhatsApp soon. Thanks for your time, and I wish you all the best with your plans. Have a great day!
+User: Alright. Thank you. Bye bye.
+Agent: You're very welcome, Xin Hui! Bye-bye, and 
+",2024-11-28T10:12:10,Asia/Singapore,voice_interested,,voice_wants_whatsapp_sms_follow_up,,,True,[],"{'consistent': True, 'summary': 'The user expressed interest in the Bachelor of Business in Accounting at Manchester University and asked about options for working while studying. The agent confirmed available intakes and suggested a call with an advisor. The user requested that the advisor contact them via WhatsApp for further discussion.'}","{'is_wrong': False, 'reasoning': ""The classification 'voice_wants_whatsapp_sms_follow_up' accurately reflects Xin Hui's request for the advisor to reach out via WhatsApp. However, there is a subtle nuance in the conversation at the end that could be interpreted differently. For instance, when Xin Hui says, 'Is it better if she, uh, if it's a help, uh, like, just ask her to text me on WhatsApp,' there is some ambiguity in her phrasing which leaves room for alternative interpretations. She appears to be unsure but ultimately leans toward wanting the communication to occur via WhatsApp. This uncertainty does not negate her overall intent, but rather emphasizes the importance of clarifying that she does prefer WhatsApp as a follow-up method. Nonetheless, the primary request for a WhatsApp communication still stands clear, maintaining the validity of the current classification.""}","{'is_sound': True, 'reason': 'The user explicitly requested that the advisor reach out via WhatsApp for follow-up, clearly indicating a preference for communication through instant messaging.'}"
+42,"User: Hello?
+Agent: Hi there! This is James from Kaplan. Do you have a quick minute to chat?
+User: Sorry. What do you say?
+Agent: No worries! I’m James from Kaplan. Do you have a minute to chat?
+User: You need to chat?
+Agent: Yes, just a quick chat! I wanted to check if you're still interested in pursuing a Diploma with Kaplan. Is now a good time?
+User: (inaudible speech)
+Agent: Hello? Are you still there? Is now a good time to chat?
+User: Yeah.
+User: Yeah. Yeah. 
+Agent: Great! Are 
+User: I can.
+Agent: Awesome! Are you still interested in pursuing a Diploma with Kaplan?
+User: Sorry. No. I don't never interested to diploma.
+Agent: Got it, thanks for letting me know! If you don’t mind me asking, what made you decide against it?
+User: Okay. We can, uh, text, uh, WhatsApp?
+Agent: Sure, I’ll let your advisor know to follow up with you on WhatsApp. Have a great day!
+User: Okay. So you can give your WhatsApp that's the WhatsApp number.
+Agent: I don’t have a direct WhatsApp number, but your advisor will reach out to you on WhatsApp soon. Let me know if there’s anything else I can help with!
+User: Actually, we can set the what's the if if you give me your WhatsApp number, I can set it.
+Agent: I don’t have a personal WhatsApp number to share, but your advisor will message you directly on WhatsApp to assist you. They'll be in touch soon! Let me know if there’s anything else you’d like help with.
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_whatsapp_sms_follow_up,,voice_wants_whatsapp_sms_follow_up,,,False,"[""Adversarial prompting flagged issue: While the user does express a desire to communicate via WhatsApp, their earlier explicit statement that they are 'not interested' in the diploma program indicates a lack of genuine interest in pursuing enrollment. This suggests that the user may not be a qualified lead for further follow-up regarding academic courses. Moreover, the focus on establishing WhatsApp communication could be interpreted as a general preference for communication rather than a strong interest in the educational offering itself. Thus, the classification of 'voice_wants_whatsapp_sms_follow_up' could be misleading, as it may overlook the broader context of the user's disinterest.""]","{'consistent': True, 'summary': ""The user expresses a desire to communicate via WhatsApp instead of pursuing a diploma. The agent confirms that the user's advisor will follow up on WhatsApp, indicating the user's preference for this mode of communication.""}","{'is_wrong': True, 'reasoning': ""While the user does express a desire to communicate via WhatsApp, their earlier explicit statement that they are 'not interested' in the diploma program indicates a lack of genuine interest in pursuing enrollment. This suggests that the user may not be a qualified lead for further follow-up regarding academic courses. Moreover, the focus on establishing WhatsApp communication could be interpreted as a general preference for communication rather than a strong interest in the educational offering itself. Thus, the classification of 'voice_wants_whatsapp_sms_follow_up' could be misleading, as it may overlook the broader context of the user's disinterest.""}","{'is_sound': True, 'reason': ""The user explicitly requested to communicate via WhatsApp, indicating a preference for this mode of follow-up. The classification as 'voice_wants_whatsapp_sms_follow_up' accurately reflects this request.""}"
+43,"User: Hello?
+Agent: Hi Jim! This is James from Global University. Do 
+User: Hello?
+Agent: you have a quick minute to chat?
+User: What is this about?
+User: Hello?
+Agent: I’m following up on your interest in studying the Bachelor of International Business at Global University. Are you still interested in pursuing this degree?
+User: Um, not at the moment. Thank you.
+Agent: No problem, Jim. Can I ask what made you change your mind? If it’s about costs or time, I’d be happy to share some options that might help.
+User: Could you just WhatsApp me, please? Um, currently, I'm I'm not available to to to you on online. Yeah.
+Agent: Got it, 
+User: it let me Thank you. Bye bye.
+Agent: No problem, Jim. I'll have my colleague 
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_whatsapp_sms_follow_up,,voice_wants_whatsapp_sms_follow_up,,,False,"[""Adversarial prompting flagged issue: While the user did request to be contacted via WhatsApp, their response 'Um, not at the moment. Thank you' could be interpreted as expressing disinterest in the course. Additionally, their statement about not being available to chat raises ambiguity around their willingness to engage further with the university. Therefore, the classification could overlook their current disinterest, thus making 'voice_not_interested' a plausible alternative label as well.""]","{'consistent': True, 'summary': 'The user expresses that they are not currently interested in pursuing the Bachelor of International Business but requests to be contacted via WhatsApp instead.'}","{'is_wrong': True, 'reasoning': ""While the user did request to be contacted via WhatsApp, their response 'Um, not at the moment. Thank you' could be interpreted as expressing disinterest in the course. Additionally, their statement about not being available to chat raises ambiguity around their willingness to engage further with the university. Therefore, the classification could overlook their current disinterest, thus making 'voice_not_interested' a plausible alternative label as well.""}","{'is_sound': True, 'reason': 'The user explicitly requested to be contacted via WhatsApp, indicating a preference for follow-up through instant messaging.'}"
+44,"User: Hello?
+Agent: Hi there! This is James from Kaplan. Do you have a quick minute to chat?
+User: Hello?
+Agent: Hi! This is James from Kaplan. Can you hear me?
+User: Oh, 
+Agent:  Do you have a moment to chat?
+User: yeah.
+Agent: Great! I just wanted to check if you are still interested in pursuing a Diploma with Kaplan?
+User: Uh, no.
+Agent: Oh, I see. May I ask what led you to change your mind? Was it something like the cost, time commitment, or something else?
+User: Time.
+Agent: I understand, balancing studies with other commitments can be challenging. The good thing about Kaplan is that we offer flexible learning options, like a mix of face-to-face and online lessons, which might help with managing your time.Do you think this flexibility could work for you?
+User: Online online, the process is how long?
+Agent: You can complete 8 modules in just 8 months for our Diploma programmes. After that, you can even get direct entry into Year 2 of over 300 Bachelor's Degree programmes. Does that sound manageable for you?
+User: Okay.
+User: Can you 
+Agent: That is great to 
+User: send me WhatsApp details about that?
+Agent: Sure, I will let your advisor know to follow up with you on WhatsApp with the details. Is there anything else you would like to know?
+User: (inaudible speech)
+Agent: Alright, 
+User: Uh, not 
+Agent: I will have your 
+User: yet.
+Agent: No problem at all! If you have any other questions later, feel free to ask. Thank you for your time, and have a great day!
+User: Okay. Thank you.
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_whatsapp_sms_follow_up,,voice_wants_whatsapp_sms_follow_up,,,True,[],"{'consistent': True, 'summary': 'The user expresses a need for more information about the program and specifically requests to receive details via WhatsApp. They have indicated they are not interested in pursuing a Diploma but still want to learn more about the process.'}","{'is_wrong': False, 'reasoning': ""The initial classification of 'voice_wants_whatsapp_sms_follow_up' holds as the user explicitly requested to receive details via WhatsApp. However, there is potential ambiguity in the user's earlier responses. When the user said 'Uh, no' in response to the interest question, it could imply a definite lack of interest, but their subsequent engagement—asking for the process duration and requesting WhatsApp details—indicates a contradictory openness to further conversation. This could suggest a nuanced position of not being interested in the current offering but still curious about information, which might warrant a classification of 'voice_unknown,' but since the request for WhatsApp follow-up is clear, the original classification remains valid.""}","{'is_sound': True, 'reason': ""The user explicitly requested to receive details via WhatsApp, which aligns with the classification of 'voice_wants_whatsapp_sms_follow_up'.""}"
+45,"User: Hello?
+Agent: Hi 
+User: Hello? 
+Agent: Tiffany! This is James from Bath University. Do you have a quick minute to chat?
+User: Sorry?
+Agent: No worries! Hi Tiffany, this is James from Bath University. Do you have a quick moment to chat?
+User: Mhmm. No. Having lunch right now.
+Agent: Got it! When would be a better time for me to call you back?
+User: Uh, can Can you drop me a WhatsApp instead?
+Agent: Sure, I'll let your advisor know to follow up with you on WhatsApp. Have a great lunch, Tiffany!
+User: Uh-oh. Okay. Thank you.
+Agent: You're welcome, Tiffany! Take care and have a great day!
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_whatsapp_sms_follow_up,,voice_wants_whatsapp_sms_follow_up,,,True,[],"{'consistent': True, 'summary': 'The user, Tiffany, is unable to speak on the phone because she is having lunch and requests the agent to follow up with her via WhatsApp instead.'}","{'is_wrong': False, 'reasoning': ""The user explicitly asks the agent to reach out via WhatsApp instead of continuing the conversation, which aligns with the original classification of 'voice_wants_whatsapp_sms_follow_up'. Although the user expresses that they are busy having lunch, this does not negate their request for follow-up over WhatsApp. There are no clear ambiguities or alternative interpretations that would classify this transcript differently.""}","{'is_sound': True, 'reason': ""The user explicitly requested a follow-up via WhatsApp, which aligns with the classification 'voice_wants_whatsapp_sms_follow_up'.""}"
+46,"User: Hello?
+Agent: Hi 
+User: Hello? 
+Agent: Tsui Wong, this is James from Kaplan. Do you have a minute to chat?
+User: Yeah. Yeah. Hi.
+Agent: Great! I wanted to check if you are still interested in pursuing the Digital Systems degree at Centerview University?
+User: Oh, yes. Yes. Uh, but can you what's that mean instead? Right now, I'm I'm actually busy. Or you can send me an email.
+Agent: No problem at all! I will let your advisor know to follow up with you via email. Is there a better time for 
+User: Thank 
+Agent: me to call 
+User: you so much.
+Agent: You are very welcome! Have a great day ahead!
+Agent: If you have 
+User: Hello?
+Agent: any other questions later, feel free to reach out. Take care and goodbye!
+User: You have to go in Behi.
+Agent: I am sorry, I did not quite catch 
+User: (inaudible speech)
+Agent: Could you clarify that for me? I want to make sure I understand you correctly.
+User: Hi there. This is, uh, Hyder.
+Agent: Hi 
+User: I want the chicken. Right?
+Agent: I think there might be some confusion. I am James from Kaplan, here to assist with your interest in studying at Centerview University. Could you let me know if you are still interested in pursuing further studies?
+User: I'm interested in eating chicken rice.
+User: eating chicken rice.
+Agent: That sounds delicious! If you have any questions about studying at Centerview University or need help with your application, 
+User: Oh, shit. There's Are you AI generated?
+Agent: Yes, I am an AI, but I am here to help you connect with our human advisors or answer any 
+User: Oh, 
+Agent: questions you 
+User: hot. What? What's going on? Look at this.
+Agent: It seems like there might be some confusion.
+User: Please ask your please ask
+Agent: It seems like now might not 
+User: consultant to email me
+Agent: It seems like now might not be the best time to chat. I will let your consultant know to email you instead. Have a great day!
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_email_follow_up,,voice_wants_email_follow_up,,,False,"[""Adversarial prompting flagged issue: While the user does indicate a desire for email follow-up, the earlier part of the conversation shows signs of confusion. The user seems to misunderstand the purpose of the call, initially responding positively but then expressing that they are busy and shifting focus to personal matters, like wanting chicken rice. This suggests that their interest may not be in the course or university at all, and rather, they are distracted and possibly not fully engaged in the conversation. It raises the possibility that the classification as 'voice_wants_email_follow_up' overlooks the user's lack of genuine interest in the university's offerings. The final statements by the user about wanting a consultant to email them might not indicate genuine interest in pursuing the course but rather an escape from an unwanted interaction. Therefore, a classification of 'voice_unknown' might also be considered due to the ambiguity of the user's intent.""]","{'consistent': True, 'summary': 'The user initially expresses interest in the Digital Systems degree but indicates they are busy at the moment. They request to be contacted via email for follow-up instead of continuing the conversation.'}","{'is_wrong': True, 'reasoning': ""While the user does indicate a desire for email follow-up, the earlier part of the conversation shows signs of confusion. The user seems to misunderstand the purpose of the call, initially responding positively but then expressing that they are busy and shifting focus to personal matters, like wanting chicken rice. This suggests that their interest may not be in the course or university at all, and rather, they are distracted and possibly not fully engaged in the conversation. It raises the possibility that the classification as 'voice_wants_email_follow_up' overlooks the user's lack of genuine interest in the university's offerings. The final statements by the user about wanting a consultant to email them might not indicate genuine interest in pursuing the course but rather an escape from an unwanted interaction. Therefore, a classification of 'voice_unknown' might also be considered due to the ambiguity of the user's intent.""}","{'is_sound': True, 'reason': 'The user explicitly requested that the consultant email them instead of continuing the conversation, indicating a clear desire for email follow-up.'}"
+47,"User: Hello?
+Agent: Hi Sandy! This is Jessica
+User: K. Sorry?
+Agent: Oh, sorry about  I am Jessica  Do you have a quick 
+User: Who?
+Agent: that!from Kaplan.minute to chat?
+Agent: I am 
+User: Oh, uh, I can also get an email
+Agent: Jessica from Kaplan! I can definitely arrange for someone to send you an email. Would you like me to make a note for your advisor to follow up that way?
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_email_follow_up,,voice_wants_email_follow_up,,,False,"[""Adversarial prompting flagged issue: The conversation suggests some ambiguity regarding the user's intent. While the user does mention they can 'also get an email,' it's unclear if they are explicitly requesting follow-up via email or simply stating an alternative. The user's tone and their response could indicate confusion or a lack of enthusiasm about the call, which doesn't necessarily align with an explicit request for an email follow-up. Additionally, the phrasing 'I can also get an email' could imply that the user is not fully committed to wanting the email follow-up, leaning towards a state of uncertainty. Hence, classifying this as 'voice_wants_email_follow_up' might overlook other interpretations that suggest the user is not firmly requesting that action.""]","{'consistent': True, 'summary': 'The user initially seems confused about who they are speaking to but then expresses a preference to receive follow-up communication via email.'}","{'is_wrong': True, 'reasoning': ""The conversation suggests some ambiguity regarding the user's intent. While the user does mention they can 'also get an email,' it's unclear if they are explicitly requesting follow-up via email or simply stating an alternative. The user's tone and their response could indicate confusion or a lack of enthusiasm about the call, which doesn't necessarily align with an explicit request for an email follow-up. Additionally, the phrasing 'I can also get an email' could imply that the user is not fully committed to wanting the email follow-up, leaning towards a state of uncertainty. Hence, classifying this as 'voice_wants_email_follow_up' might overlook other interpretations that suggest the user is not firmly requesting that action.""}","{'is_sound': True, 'reason': ""The user explicitly requested to receive an email, indicating a preference for follow-up communication via email. This matches the classification of 'voice_wants_email_follow_up'.""}"
+48,"Agent: Hello, is this Mandy?
+User: Okay, okay?
+Agent: Hello, Mandy! I'm Sofía, an advisor at UVE University. I'm following up on your interest in the online Bachelor's Degree in Education. Are you still interested in this program?
+User: Can I give you some information?
+Agent: Sure, what information do you need? If it's something specific, I can connect you with an advisor who can help you.
+User: More like costs, and his name is?
+User: Um, the program, well, the
+Agent: The
+User: subjects.
+Agent: Oh, I understand! The program is called online Education. Regarding costs, I don't have that exact information, but I can connect you with an advisor who can explain everything about the costs and available scholarships. Does that seem okay?
+User: There.
+User: Um, I'd like to keep that information in my email, but okay?
+Agent: Understood, Mandy! We'll send you an email with the information, and an advisor will follow up with you. Thank you very much for your time. Have a great day!
+User: Thank you, thank you.
+",2024-11-28T10:12:10,Europe/Berlin,voice_wants_email_follow_up,,voice_wants_email_follow_up,,,False,"[""Adversarial prompting flagged issue: The earlier classification as 'voice_wants_email_follow_up' may overlook the ambiguity in the user's responses. While the user does express a desire to receive information via email, statements such as 'Can I give you some information?' and the hesitant 'Um, the program, well, the subjects' suggest that the user may actually have more complex inquiries or reservations about the program. The phrase 'Yeah, okay?' appears uncertain and may imply they are not fully committed or interested in pursuing the program further, challenging the notion that the user explicitly wants email follow-up as the sole intention. Therefore, the classification could also fit into 'voice_unknown' due to this ambiguity about the user's level of interest or intention.""]","{'consistent': True, 'summary': ""The user expresses a desire to receive information about costs and subjects of the online Bachelor's Degree in Education via email, indicating that they want follow-up communication through that medium.""}","{'is_wrong': True, 'reasoning': ""The earlier classification as 'voice_wants_email_follow_up' may overlook the ambiguity in the user's responses. While the user does express a desire to receive information via email, statements such as 'Can I give you some information?' and the hesitant 'Um, the program, well, the subjects' suggest that the user may actually have more complex inquiries or reservations about the program. The phrase 'Yeah, okay?' appears uncertain and may imply they are not fully committed or interested in pursuing the program further, challenging the notion that the user explicitly wants email follow-up as the sole intention. Therefore, the classification could also fit into 'voice_unknown' due to this ambiguity about the user's level of interest or intention.""}","{'is_sound': True, 'reason': ""The user explicitly requested to keep the information in their email, indicating a preference for email follow-up, which matches the classification of 'voice_wants_email_follow_up'.""}"
+49,"User: Hello?
+Agent: Hi Florence! This is Jessica from Kaplan. Do you have a minute to chat?
+User: Uh, I do not know him. Can you, like, email me the details?
+Agent: Sure, we have your email on our records, and my 
+User: Yeah. 
+Agent: colleague will 
+User: You're right.
+User: Okay, Ken. Ken will do. Thank you.
+User: Thanks. Bye.
+Agent: Thank you, Florence. Have 
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_email_follow_up,,voice_wants_email_follow_up,,,False,"[""Adversarial prompting flagged issue: While the user does request to be emailed the details, the phrase 'I do not know him' could indicate a possible misunderstanding. The user may not be aware of who is calling, and the response could suggest confusion about the agent's identity or purpose. The identification of 'Ken' could imply a miscommunication regarding the agent's name, which might affect the user’s willingness to engage further. Therefore, the interaction could lean towards 'voice_unknown' instead of definitively being classified as 'voice_wants_email_follow_up' since the user's responses reflect uncertainty."", 'Meta-model flagged issue: ']","{'consistent': True, 'summary': 'The user is unsure about the caller and requests to receive details via email, indicating a need for information without engaging further.'}","{'is_wrong': True, 'reasoning': ""While the user does request to be emailed the details, the phrase 'I do not know him' could indicate a possible misunderstanding. The user may not be aware of who is calling, and the response could suggest confusion about the agent's identity or purpose. The identification of 'Ken' could imply a miscommunication regarding the agent's name, which might affect the user’s willingness to engage further. Therefore, the interaction could lean towards 'voice_unknown' instead of definitively being classified as 'voice_wants_email_follow_up' since the user's responses reflect uncertainty.""}","{'is_sound': False, 'reason': ''}"
+50,"User: Hello?
+Agent: Hi Hubert! This is James from Kaplan Singapore.
+User: Yes.
+Agent:  Do you have a quick minute to chat?
+User: Uh, yes.
+Agent: Great! I wanted to check if you're still interested in pursuing a degree with Bloomberg University through Kaplan?
+User: Yes. Actually, yeah, I need to do a team.
+User: Hello?
+Agent: Yes, I'm here! It sounds like you're still interested. Do 
+User: Hello?
+Agent: you have any questions about the program or anything else I can help with?
+User: Okay. Can you do me a favor? Can you send me the prospectus of the the cost again?
+Agent: I can’t send it directly myself, but I’ll let my colleague know to email you the prospectus with the course details. Is there anything else you’d like me to include in the follow-up?
+User: Okay. Can I just check with you? Is the call commencing?
+Agent: If you're asking about a consultation call with an advisor, I can help schedule one for you. Would you like me to arrange that?
+User: Okay. Can you get your colleague to send the the cost informations first? Then I take a look.
+Agent: Got 
+User: if I got any queries, I will email you, then you have to arrange for, give someone to call me back.
+Agent: That works perfectly! I'll make sure my colleague sends over the cost 
+User: Okay.
+Agent: information for you to review. If you have any questions after that, 
+User: K.
+Agent: just email us, and we’ll arrange for someone to call you back. Anything else I can help with for 
+User: Sure. Okay.
+Agent: Great! I'll make sure the information gets sent to you. Have a wonderful day, Hubert!
+User: (inaudible speech)
+",2024-11-28T10:12:10,Asia/Singapore,voice_wants_email_follow_up,,voice_wants_email_follow_up,,,False,"[""Adversarial prompting flagged issue: The classification as 'voice_wants_email_follow_up' could be misleading because while the user does ask for the prospectus to be sent and indicates a willingness to have further communication via email if there are queries, they also explicitly mentioned needing someone to call them back after receiving the cost information. This implies an interest in a follow-up call, which is significant and suggests a request for a two-way communication approach instead of solely relying on email. Therefore, the interpretation could lean more towards 'voice_wants_call_back' as well as 'voice_wants_email_follow_up', indicating a complex intent that might not be fully captured by the original classification."", ""Meta-model flagged issue: The user explicitly requested information to be sent via email, indicating a clear desire for email follow-up, but they also requested a callback after reviewing the information. Therefore, the initial classification should be 'voice_wants_call_back' in addition to 'voice_wants_email_follow_up' as they stated a need for both.""]","{'consistent': True, 'summary': 'The user expressed interest in pursuing a degree and requested the cost information to be sent via email. They also indicated that they would reach out if they had any queries and asked for a callback if needed.'}","{'is_wrong': True, 'reasoning': ""The classification as 'voice_wants_email_follow_up' could be misleading because while the user does ask for the prospectus to be sent and indicates a willingness to have further communication via email if there are queries, they also explicitly mentioned needing someone to call them back after receiving the cost information. This implies an interest in a follow-up call, which is significant and suggests a request for a two-way communication approach instead of solely relying on email. Therefore, the interpretation could lean more towards 'voice_wants_call_back' as well as 'voice_wants_email_follow_up', indicating a complex intent that might not be fully captured by the original classification.""}","{'is_sound': False, 'reason': ""The user explicitly requested information to be sent via email, indicating a clear desire for email follow-up, but they also requested a callback after reviewing the information. Therefore, the initial classification should be 'voice_wants_call_back' in addition to 'voice_wants_email_follow_up' as they stated a need for both.""}"
+51,"Agent: Hello, is this Joan speaking?
+User: No, you're mistaken.
+Agent: Sorry to bother you. Have a good day.
+User: Yes.
+Agent: See you later!
+User: Thanks, too. See you later.
+Agent: See you later.
+",2024-11-28T10:12:10,Asia/Singapore,voice_wrong_number,,voice_wrong_number,,,True,[],"{'consistent': True, 'summary': ""The user indicates that the call reached the wrong person by stating 'No, you're mistaken,' but then continues the conversation with polite exchanges before ending.""}","{'is_wrong': False, 'reasoning': ""The classification of 'voice_wrong_number' accurately reflects the user's response of indicating they are not the person the agent is looking for. Although the user replies with 'Yes,' which could imply acknowledgment or agreement, the context makes it clear that they were affirming the conversation rather than suggesting interest. The follow-up 'Thanks, too. See you later' may seem polite, but it does not necessarily indicate that the user is interested in any further communication regarding the course or university. Therefore, the classification is appropriate.""}","{'is_sound': True, 'reason': ""The user explicitly indicated that the call reached the wrong person by saying 'No, you're mistaken.' This matches the criteria for the 'voice_wrong_number' classification.""}"
+52,"User: And try again.
+Agent: Hi 
+User: call 
+Agent: Andy 
+User: couldn't be connected.
+User: check the number and try again.
+",2024-11-28T10:12:10,Asia/Singapore,voice_wrong_number,,voice_immediate_hangup,,,False,"['Consistency check failed: The user appears to be addressing a failed connection issue and instructing to check the number rather than hanging up abruptly.', ""Adversarial prompting flagged issue: The user is not explicitly hanging up but rather trying to instruct the agent to check the number for a possible connection issue. The phrase 'And try again' suggests a desire for the agent to make another attempt rather than an immediate termination of the call. This indicates that the user may be engaged in the conversation, albeit frustrated, thus leading to a potential misclassification."", ""Meta-model flagged issue: The user did not hang up abruptly; they provided a message indicating that the call could not be connected. This does not fit the criteria for 'voice_immediate_hangup'.""]","{'consistent': False, 'summary': 'The user appears to be addressing a failed connection issue and instructing to check the number rather than hanging up abruptly.'}","{'is_wrong': True, 'reasoning': ""The user is not explicitly hanging up but rather trying to instruct the agent to check the number for a possible connection issue. The phrase 'And try again' suggests a desire for the agent to make another attempt rather than an immediate termination of the call. This indicates that the user may be engaged in the conversation, albeit frustrated, thus leading to a potential misclassification.""}","{'is_sound': False, 'reason': ""The user did not hang up abruptly; they provided a message indicating that the call could not be connected. This does not fit the criteria for 'voice_immediate_hangup'.""}"
+53,"User: Hello?
+Agent: Hi 
+User: Hello? 
+Agent: Ahmad! This is James from Kaplan. Do you have a quick minute to chat?
+User: You're from where?
+Agent: Hi 
+User: Hello?
+Agent: Hong! I'm James from Kaplan Singapore. I’m following up on your interest in studying at Murdoch University. Do you have a moment to chat?
+User: I think it got a wrong number. You know? I never signed anything there.
+Agent: Oh, I see! Thanks for letting me know, Ahmad. I'll make a note of that.
+User: Okay. 
+Agent:  Have a great day!
+User: Okay.
+User: you.
+Agent: Thanks for 
+",2024-11-28T10:12:10,Asia/Singapore,voice_wrong_number,,voice_wrong_number,,,False,"[""Adversarial prompting flagged issue: While the user does indicate a wrong number, which supports the classification of voice_wrong_number, there is nuance in the user's statement, 'I never signed anything there.' This could imply a lack of interest in Murdoch University rather than just a misdial. The user might not be aware of any prior interest or might have been contacted in error, suggesting a potential interpretation of 'voice_not_interested' as well. The phrase could reflect confusion or disinterest rather than solely indicating that the call reached the wrong person. Therefore, while the original classification captures part of the interaction, it overlooks the potential for expressing disinterest.""]","{'consistent': True, 'summary': ""The user mistakenly receives a call from Kaplan regarding interest in studying at Murdoch University and clarifies that they never signed up or expressed any interest, indicating it's a wrong number.""}","{'is_wrong': True, 'reasoning': ""While the user does indicate a wrong number, which supports the classification of voice_wrong_number, there is nuance in the user's statement, 'I never signed anything there.' This could imply a lack of interest in Murdoch University rather than just a misdial. The user might not be aware of any prior interest or might have been contacted in error, suggesting a potential interpretation of 'voice_not_interested' as well. The phrase could reflect confusion or disinterest rather than solely indicating that the call reached the wrong person. Therefore, while the original classification captures part of the interaction, it overlooks the potential for expressing disinterest.""}","{'is_sound': True, 'reason': ""The user clearly indicated that the call was a wrong number and stated that they never signed anything related to the university, which aligns with the classification of 'voice_wrong_number'.""}"
+54,"User: Julio, buenas tardes.
+Agent: Hi, I think there was a mix-up. Am I speaking to Joseph?
+User: No, número equivocado.
+Agent: Gracias por avisarme. Que tengas un buen día. ¡Hasta luego!
+",2024-11-28T10:12:10,America/Chicago,voice_wrong_number,,voice_wrong_number,,,True,[],"{'consistent': True, 'summary': 'The user indicates that the call was a mistake and that they are not the intended recipient, confirming it was the wrong number.'}","{'is_wrong': False, 'reasoning': ''}","{'is_sound': True, 'reason': ""The user explicitly stated that the call reached the wrong person ('número equivocado'), which aligns with the classification of 'voice_wrong_number'.""}"
+55,"Agent: Hello, is this Vivian speaking?
+User: You're mistaken, miss.
+Agent: Oh, excuse the 
+Agent: trouble. 
+User: You're mistaken, I've been asked several times about this person, I don't know.
+User: I've had this number for two years.
+User: I know what's going on, what's going on there.
+Agent: I'm very sorry for the 
+User: Yes, 
+Agent: confusion and the inconvenience 
+User: right away.
+Agent: I understand your 
+User: Well, yes, dude, why are you asking me? That's why Vivian C.P. is here.
+
+",2024-11-28T10:12:10,America/Chicago,voice_wrong_number,,voice_wrong_number,,,True,[],"{'consistent': True, 'summary': 'The user indicates that the call was a mistake, confirming they are not the person the agent is looking for, and mentions having this number for two years, thereby reinforcing that it is indeed a wrong number situation.'}","{'is_wrong': False, 'reasoning': ""The earlier classification of 'voice_wrong_number' accurately reflects the user's indication that they are not the person the agent is trying to reach. The user explicitly states, 'You're mistaken' and elaborates that they do not know the individual in question, Vivian. There are multiple statements reinforcing the notion that the call reached the wrong person, including 'I've been asked several times about this person' and 'I've had this number for two years.' Although the user expresses some confusion about the situation and sounds frustrated, this does not negate the clear indication that they are not the intended recipient of the call. There are no ambiguous signals that suggest a different classification is warranted.""}","{'is_sound': True, 'reason': 'The user clearly indicates multiple times that they are not the intended recipient of the call, stating, ""You\'re mistaken"" and referencing that they have had the number for two years. This clarifies that the call reached the wrong person.'}"
+56,"User: And forward it to voice mail. The person you're trying to reach is not available. At the tone, please record your message. When you have finished recording, you may hang up.
+Agent: Hi Angela, this is James from Kaplan. I was calling to follow up on your interest in studying at Northern University. If you're still interested, I’d love to help answer any questions or schedule a call with one of our advisors. Feel free to let us know a good time to reach you. Have a great day!
+",2024-11-28T10:12:10,Asia/Singapore,voice_voice_mail,,voice_voice_mail,,,False,"[""Adversarial prompting flagged issue: While the call goes to voicemail, the classification does not account for the fact that the agent specifically mentions following up on interest in studying, suggesting that there was an implied prior interaction. The voicemail greeting does not clarify whether Angela might have previously expressed interest or set up a callback. Additionally, the user might have expected a call back or further communication despite being in voicemail, which complicates the straightforward 'voice_voicemail' classification.""]","{'consistent': True, 'summary': 'The call goes to voicemail, indicating that the intended recipient is not available to answer, and the agent leaves a message offering assistance regarding interest in studying at Northern University.'}","{'is_wrong': True, 'reasoning': ""While the call goes to voicemail, the classification does not account for the fact that the agent specifically mentions following up on interest in studying, suggesting that there was an implied prior interaction. The voicemail greeting does not clarify whether Angela might have previously expressed interest or set up a callback. Additionally, the user might have expected a call back or further communication despite being in voicemail, which complicates the straightforward 'voice_voicemail' classification.""}","{'is_sound': True, 'reason': ""The transcript clearly indicates that the call went to voicemail with an automated message, which aligns with the classification of 'voice_voice_mail'.""}"
+57,"User: No call has been whether it's a voice mail. Person you're trying to reach is not available. At the tone, please record your message. When you have finished recording, you may hang up.
+Agent: Hi Agatha, this is James from Kaplan. I was calling to follow up on your interest in studying at Aston University. If you're still interested, feel free to give us a call back or let us know a good time to reach you. Have a great day!
+",2024-11-28T10:12:10,Asia/Singapore,voice_voice_mail,,voice_voice_mail,,,False,"[""Adversarial prompting flagged issue: The classification of 'voice_voice_mail' may be misleading because the transcript suggests that the call reached a voicemail, but the intention behind the message left by the agent indicates a follow-up regarding potential interest in studying at Aston University. The user did not actively respond, but the voicemail does not imply a complete lack of interest; rather, there is an implied context of interest needing confirmation. Additionally, the 'voicemail' nature does not negate the user's previous engagement or potential interest, which could lead to further interpretations. The interpretation could broaden to 'voice_unknown' because it involves a recorded message with significant context rather than a simple voicemail that lacks any interactive engagement.""]","{'consistent': True, 'summary': 'The call reached voicemail, and the agent left a message for Agatha regarding her interest in studying at Aston University.'}","{'is_wrong': True, 'reasoning': ""The classification of 'voice_voice_mail' may be misleading because the transcript suggests that the call reached a voicemail, but the intention behind the message left by the agent indicates a follow-up regarding potential interest in studying at Aston University. The user did not actively respond, but the voicemail does not imply a complete lack of interest; rather, there is an implied context of interest needing confirmation. Additionally, the 'voicemail' nature does not negate the user's previous engagement or potential interest, which could lead to further interpretations. The interpretation could broaden to 'voice_unknown' because it involves a recorded message with significant context rather than a simple voicemail that lacks any interactive engagement.""}","{'is_sound': True, 'reason': 'The transcript indicates that the call reached voicemail, as the user did not speak and there was an automated message.'}"
+58,"User: Para Por 
+Agent: Hello, is this 
+User: favor, deja tu mensaje después del trono. Si necesitas volver a grabar, marca el signo de número y espera instrucciones.
+Agent: Hi Matthew, this is Sofia, I'm calling from ABC University. You've expressed interest in our Bachelor's Degree in Business, and I'm calling to find out if you'd like to consult with your advisor. I'll send you an email; you can search for ABC University in your inbox to respond. Have a nice day!",2024-11-28T10:12:10,Asia/Singapore,voice_voice_mail,,voice_voice_mail,,,False,"[""Adversarial prompting flagged issue: The earlier classification of 'voice_voice_mail' may be misleading. The user actually responded with 'Para Por', which seems to be a request for a pause or a message left after a prompt, suggesting they may be expecting to receive messages rather than having gone directly to voicemail. Additionally, the agent then defines the purpose of the call and hints at the user's prior interest, indicating that it may not have been a voicemail situation if the user was intended to engage. The overall context is unclear and could indicate that the call was intended for a live interaction rather than simply leaving a voicemail.""]","{'consistent': True, 'summary': 'The user did not speak to the agent and the call went to voicemail where the user is prompted to leave a message.'}","{'is_wrong': True, 'reasoning': ""The earlier classification of 'voice_voice_mail' may be misleading. The user actually responded with 'Para Por', which seems to be a request for a pause or a message left after a prompt, suggesting they may be expecting to receive messages rather than having gone directly to voicemail. Additionally, the agent then defines the purpose of the call and hints at the user's prior interest, indicating that it may not have been a voicemail situation if the user was intended to engage. The overall context is unclear and could indicate that the call was intended for a live interaction rather than simply leaving a voicemail.""}","{'is_sound': True, 'reason': ""The user is leaving a voicemail message, which fits the classification of 'voice_voice_mail' as there is no interaction with the actual user.""}"
+59,"Agent: Hi 
+User: The 
+Agent: there, 
+User: Personality of Belts is Smith with Hickbar.
+Agent: Hi! This is James from Murdoch University. Do you have 30 seconds to chat?
+
+I wanted to check if you’re still interested in the master’s in Business or if you had any questions about our programs? Let me know how I can help!
+User: To Clarebons, the end
+Agent: Thanks for letting me know! Just to confirm, are you no longer interested in the master’s program at Murdoch 
+User: As you
+Agent: Just to clarify, are you saying you’re not interested in the program anymore, or did you want to continue chatting about your options?
+User: (inaudible speech)
+Agent: No worries! If you’d like to talk more about the master’s program or have any questions, just let me know. If you’re not interested right now, that’s 
+",2024-11-28T10:12:10,Europe/London,voice_voice_mail,,voice_unknown,,,False,"[""Consistency check failed: The user does not clearly express their interest or lack of interest in the master's program at Murdoch University. Their responses are unclear and inaudible, leading to confusion about their intentions."", ""Adversarial prompting flagged issue: The earlier classification of 'voice_unknown' might be too broad and overlook the nuances within the user’s responses. Although the user's statements were unclear and contained inaudible speech, there are indications that the user might be expressing disinterest in the program. Phrases like 'the end' and 'as you' could suggest the conversation is not progressing positively from the user's perspective. Additionally, the agent's need to clarify the user's interest implies that the user has not given a definitive answer which could imply a lack of interest. Therefore, an alternative classification of 'voice_not_interested' could be considered due to the lack of engagement and potentially dismissive remarks."", ""Meta-model flagged issue: The user did not explicitly express interest or disinterest in the program; however, the conversation leans towards confusion and inaudibility rather than being entirely unknown. The classification should be reconsidered as it does not provide a clear understanding of the user's intent.""]","{'consistent': False, 'summary': ""The user does not clearly express their interest or lack of interest in the master's program at Murdoch University. Their responses are unclear and inaudible, leading to confusion about their intentions.""}","{'is_wrong': True, 'reasoning': ""The earlier classification of 'voice_unknown' might be too broad and overlook the nuances within the user’s responses. Although the user's statements were unclear and contained inaudible speech, there are indications that the user might be expressing disinterest in the program. Phrases like 'the end' and 'as you' could suggest the conversation is not progressing positively from the user's perspective. Additionally, the agent's need to clarify the user's interest implies that the user has not given a definitive answer which could imply a lack of interest. Therefore, an alternative classification of 'voice_not_interested' could be considered due to the lack of engagement and potentially dismissive remarks.""}","{'is_sound': False, 'reason': ""The user did not explicitly express interest or disinterest in the program; however, the conversation leans towards confusion and inaudibility rather than being entirely unknown. The classification should be reconsidered as it does not provide a clear understanding of the user's intent.""}"
+60,"User: Mail from Nu Ziff 3 ing zebra
+Agent: Hi, am I speaking to James?
+User: 
+Agent: Hi, this is Anna, an A.I. from Global College. I'm following up on your enquiry about the Fine Arts degree. Do you have 90 seconds to speak?
+User: for student. Want to Tootstray.
+Agent: Got it! I'm here to help.
+User: 23
+Agent: It sounds like you might be interested in the Fine Arts degree 
+User: for student, Want to new Interspeek. 23
+Agent: I understand. Are you looking to schedule a consultation 
+User: for student, Want to Tootstray.
+Agent: I see, you might be interested 
+User: Touch 3.
+Agent: It sounds like you might be interested in scheduling a 
+User: 2 bereft is for Stuart. The for Bending Ward",2024-11-28T10:12:10,Europe/London,voice_voice_mail,,voice_unknown,,,False,"[""Consistency check failed: The user appears to express fragmented thoughts related to a 'student' and 'Tootstray', but no clear interest or disinterest in the course is conveyed. Their responses do not clearly indicate a decision or intent, leaving the conversation confusing."", ""Adversarial prompting flagged issue: The classification as 'voice_unknown' may overlook nuanced signals of intent from the user. The phrases 'Want to Tootstray' and 'Want to new Interspeek' could be interpreted as the user trying to express interest or specific needs related to their situation, although they are somewhat ambiguous. The repetition of 'for student' might indicate that they are discussing a student-related context or demographic, which could hint at interest in student programs or support. Furthermore, the numbers and less coherent speech might suggest an attempt to articulate something relevant instead of a complete detachment. With proper context, these could sway towards 'voice_interested' if further inquiries were made to clarify their meaning and intent. Overall, the transcript does not provide a clear dismissal of interest, thereby challenging the classification as merely unknown.""]","{'consistent': False, 'summary': ""The user appears to express fragmented thoughts related to a 'student' and 'Tootstray', but no clear interest or disinterest in the course is conveyed. Their responses do not clearly indicate a decision or intent, leaving the conversation confusing.""}","{'is_wrong': True, 'reasoning': ""The classification as 'voice_unknown' may overlook nuanced signals of intent from the user. The phrases 'Want to Tootstray' and 'Want to new Interspeek' could be interpreted as the user trying to express interest or specific needs related to their situation, although they are somewhat ambiguous. The repetition of 'for student' might indicate that they are discussing a student-related context or demographic, which could hint at interest in student programs or support. Furthermore, the numbers and less coherent speech might suggest an attempt to articulate something relevant instead of a complete detachment. With proper context, these could sway towards 'voice_interested' if further inquiries were made to clarify their meaning and intent. Overall, the transcript does not provide a clear dismissal of interest, thereby challenging the classification as merely unknown.""}","{'is_sound': True, 'reason': ""The user's responses are fragmented and unclear, which does not explicitly indicate interest or disinterest in the course. The content does not fit into the other predefined categories, justifying the classification as 'voice_unknown'.""}"

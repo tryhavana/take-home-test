@@ -1,0 +1,18 @@
+[project]
+name = "verification"
+version = "0.1.0"
+description = "Verification service for classified intents"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.12.15",
+    "black>=25.9.0",
+    "dotenv>=0.9.9",
+    "fastapi>=0.117.1",
+    "huggingface-hub>=0.35.0",
+    "isort>=6.0.1",
+    "openai>=1.108.1",
+    "pandas>=2.3.2",
+    "typing-extensions>=4.15.0",
+    "uvicorn>=0.37.0",
+]
